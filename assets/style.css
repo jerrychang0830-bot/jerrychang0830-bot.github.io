@@ -395,6 +395,8 @@ a { color: inherit; }
   color: var(--orange);
 }
 .years p:last-child { font-size: 1.15rem; }
+.years .big { color: #c96c0c; }
+.about-hero .eyebrow { color: #f29130; }
 
 /* ---------- 部落格 ---------- */
 .posts li {
