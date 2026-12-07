@@ -167,6 +167,16 @@
         <input class="inp" type="tel" id="q13" name="phone" maxlength="20" inputmode="tel" autocomplete="tel" required>
       </div>
 
+      <fieldset class="field" data-group="found">
+        <legend class="q">14. 你是從哪裡知道我的？<span class="sub">（選填）</span></legend>
+        <label class="opt"><input type="radio" name="found" value="臉書貼文"> 臉書貼文</label>
+        <label class="opt"><input type="radio" name="found" value="Threads（脆）"> Threads（脆）</label>
+        <label class="opt"><input type="radio" name="found" value="LINE 官方帳號"> LINE 官方帳號</label>
+        <label class="opt"><input type="radio" name="found" value="Google 搜尋或官網"> Google 搜尋或官網</label>
+        <label class="opt"><input type="radio" name="found" value="朋友介紹"> 朋友介紹</label>
+        <label class="opt"><input type="radio" name="found" value="其他或忘了"> 其他或忘了</label>
+      </fieldset>
+
       <p class="note-dark">資料只用於初診前了解你的狀況，電話只用來回覆你。</p>
       <p id="msg" class="form-msg" role="alert" hidden></p>
       <button class="btn btn-navy" type="submit" id="send">送出問卷</button>
@@ -220,6 +230,17 @@
     });
   });
 
+  // 來源：連結帶的 ?src= 與第 14 題的選擇，一起寫在「卡關過程」欄最前面
+  function withSource(history) {
+    var found = picked('found')[0];
+    var ref = '';
+    try { ref = (new URLSearchParams(location.search).get('src') || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 20); } catch (e) {}
+    var tag = [];
+    if (found) tag.push('來源：' + found);
+    if (ref) tag.push('連結：' + ref);
+    return tag.length ? '【' + tag.join('｜') + '】' + (history ? ' ' + history : '') : history;
+  }
+
   function picked(name) {
     return Array.prototype.map.call(form.querySelectorAll('input[name=' + name + ']:checked'), function (i) { return i.value; });
   }
@@ -261,7 +282,7 @@
       abandoned: picked('abandoned'),
       pain: picked('pain'),
       goal: picked('goal')[0],
-      history: document.getElementById('q11').value.trim(),
+      history: withSource(document.getElementById('q11').value.trim()),
       timeline: picked('timeline')[0],
       phone: phone
     };
