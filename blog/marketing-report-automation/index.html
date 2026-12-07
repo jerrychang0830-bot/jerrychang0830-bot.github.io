@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>行銷費用月報自動化：Excel 月報和寄信草稿每月自己做好 | 杰瑞的訂單廚房</title>
+<meta name="description" content="費用申報表單和年度預算表分兩份，每月人工比對要 2 到 3 小時。改成每月 1 日 9 點排程自動跑：產出 8 個工作表、138 條公式、0 錯誤的 Excel 月報，加一封 Gmail 草稿，人只負責檢查後按寄出。">
+<meta property="og:site_name" content="杰瑞的訂單廚房">
+<meta property="og:type" content="article">
+<meta property="og:title" content="行銷費用月報自動化：Excel 月報和寄信草稿每月自己做好">
+<meta property="og:description" content="每月 1 日 9 點排程自動跑，產出 8 個工作表的 Excel 月報和 Gmail 草稿，人只負責檢查後按寄出。">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://jerrychang0830-bot.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="杰瑞的訂單廚房｜行銷 × AI 導入顧問，專治南台灣製造業的接單斷層">
+<meta property="article:published_time" content="2026-12-07">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://jerrychang0830-bot.github.io/assets/og.jpg">
+<link rel="canonical" href="https://jerrychang0830-bot.github.io/blog/marketing-report-automation/">
+<meta property="og:url" content="https://jerrychang0830-bot.github.io/blog/marketing-report-automation/">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "行銷費用月報自動化：每月 1 號早上 9 點，Excel 月報和寄信草稿自己做好",
+  "description": "費用申報表單和年度預算表分兩份，每月人工比對要 2 到 3 小時。改成每月 1 日 9 點排程自動跑，產出 8 個工作表、138 條公式、0 錯誤的 Excel 月報，加一封 Gmail 草稿，人只負責檢查後按寄出。",
+  "url": "https://jerrychang0830-bot.github.io/blog/marketing-report-automation/",
+  "mainEntityOfPage": "https://jerrychang0830-bot.github.io/blog/marketing-report-automation/",
+  "datePublished": "2026-12-07",
+  "dateModified": "2026-12-07",
+  "inLanguage": "zh-Hant-TW",
+  "image": [
+    "https://jerrychang0830-bot.github.io/assets/blog/marketing-report-flow.svg",
+    "https://jerrychang0830-bot.github.io/assets/og.jpg"
+  ],
+  "keywords": "行銷費用月報, 月報自動化, Excel 報表自動產出, Google 表單, 預算執行率, AI 排程",
+  "author": {
+    "@type": "Person",
+    "name": "杰瑞",
+    "url": "https://jerrychang0830-bot.github.io/about/"
+  },
+  "publisher": {
+    "@type": "ProfessionalService",
+    "name": "杰瑞的訂單廚房",
+    "url": "https://jerrychang0830-bot.github.io/"
+  },
+  "about": {
+    "@type": "Service",
+    "name": "行銷費用月報自動化",
+    "url": "https://jerrychang0830-bot.github.io/packages/#pkg-report",
+    "provider": {
+      "@type": "ProfessionalService",
+      "name": "杰瑞的訂單廚房",
+      "url": "https://jerrychang0830-bot.github.io/"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "首頁", "item": "https://jerrychang0830-bot.github.io/" },
+    { "@type": "ListItem", "position": 2, "name": "部落格", "item": "https://jerrychang0830-bot.github.io/blog/" },
+    { "@type": "ListItem", "position": 3, "name": "行銷費用月報自動化", "item": "https://jerrychang0830-bot.github.io/blog/marketing-report-automation/" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://jerrychang0830-bot.github.io/blog/marketing-report-automation/",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "行銷費用月報應該放哪些數字？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "至少三層：當月實際和預算的差異與執行率、年初至今的累計、全年度預算還剩多少可用。只看當月容易看錯，例如某個月執行率偏低，可能只是費用排在下半年。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "一筆費用要算在哪個月，看支出日期還是申報日期？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "統一看申報表單的填寫時間。支出日期是填表人自己打的，常有補填或打錯，會讓同一筆費用跨月重複算或漏掉。這條規則要寫在報表備註裡，看報表的人才不用猜。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "AI 可以幫我直接把月報寄出去嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "做得到，但不這樣做。AI 只建立 Gmail 草稿，由負責人檢查後按寄出。對外的信最後按下去的要是人，資料有錯才不會直接寄到收件人手上。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "自動產出的 Excel，數字是寫死的還是公式？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "全部用 Excel 公式，不寫死結果。使用者改一個數字，整份報表跟著連動，接手的人也能自己調整。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "怎麼確定自動產出的 Excel 沒有算錯？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "產出後整份檔案重新計算一次，確認公式錯誤數是 0。重算通過只代表公式算得出來，不代表範圍正確，所以會先拿兩三條公式對過實際數值，再擴展成整張表。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "這套做法可以用在行銷以外的部門嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。架構是兩份資料來源、比對、分層彙總、產出報表、建立通知草稿，只要有預算和實際支出要對的部門都能套，例如業務費用、專案成本、部門營運費用。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "做一套月報自動化要多少錢？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "依資料來源和串接難易度報價，不公開固定價格。先填 3 分鐘問卷，再用 LINE 聊 15 分鐘免費初診，確認問題出在哪，再報價。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../../">杰瑞的訂單廚房</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">選單</button>
+    <nav id="site-nav" class="site-nav" aria-label="主選單">
+      <ul>
+        <li><a href="../../">首頁</a></li>
+        <li><a href="../../services/">服務與收費</a></li>
+        <li><a href="../../diagnosis/">驗食材（診斷服務）</a></li>
+        <li><a href="../../cases/">案例</a></li>
+        <li><a href="../../packages/">工作包</a></li>
+        <li><a href="../" aria-current="page">部落格</a></li>
+        <li><a href="../../about/">關於杰瑞</a></li>
+      </ul>
+      <a class="btn btn-sm" href="../../intake/" rel="noopener">免費初診</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="post">
+<header class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="麵包屑"><a href="../../">首頁</a> ／ <a href="../">部落格</a> ／ 行銷費用月報自動化</nav>
+    <h1>行銷費用月報自動化：每月 1 號早上 9 點，Excel 月報和寄信草稿自己做好</h1>
+    <p class="post-meta">作者：<a href="../../about/">杰瑞</a>｜<time datetime="2026-12-07">2026 年 12 月 7 日</time>｜對應工作包：<a href="../../packages/#pkg-report">行銷費用月報自動化</a></p>
+  </div>
+</header>
+
+<div class="section">
+  <div class="wrap prose post-body">
+    <aside class="tldr" aria-label="重點摘要">
+      <h2>先講結論</h2>
+      <ul class="bullets">
+        <li>問題：費用申報在 Google 表單，年度預算在另一份試算表，每月人工比對、重算累計，估計要 2 到 3 小時。</li>
+        <li>做法：每月 1 日 09:00 排程自動執行，讀兩份資料、比對三層數字、產出 Excel 月報、建立 Gmail 草稿。</li>
+        <li>成果：以 2026 年 7 月報表為例，8 個工作表、138 條 Excel 公式、公式錯誤 0、人工動作只剩 1 次（檢查後按寄出）。</li>
+        <li>最有用的不是省時間，是看見盲點：報表一跑出來，才發現數位行銷的廣告預算從年初到當月一塊都沒動用。</li>
+      </ul>
+    </aside>
+
+    <h2>每個月都要重做一次的月報，卡在哪？</h2>
+    <p>這個案子是一間公司的行銷部（以下用化名甲公司）。月初做行銷費用月報，是他們最花時間、又最沒產值的例行工作：</p>
+    <ul class="bullets">
+      <li>資料分兩邊：費用申報在 Google 表單，年度預算在另一份試算表，兩邊格式完全不同。</li>
+      <li>要手工對：把「區別 × 月份」的預算攤開，再一筆一筆對當月實際支出。</li>
+      <li>每月重算：年初至今累計、年度執行率、剩餘可用預算，每個月都要重算一次。</li>
+      <li>格式不一致：不同人做的月報，欄位、顏色、公式都不一樣，跨月很難比。</li>
+      <li>容易錯：手動加總加上寫死的數字，改一個地方要跟著改十幾處。</li>
+    </ul>
+
+    <h2>改成什麼樣子？</h2>
+    <p>整套流程交給一個每月 1 日 09:00 自動執行的排程。跑一次，會產出兩樣東西：</p>
+    <ol class="plain">
+      <li>一份 8 個工作表的 Excel 月報，存到指定資料夾。</li>
+      <li>一封已經寫好的 Gmail 草稿，負責人打開檢查、按寄出就好。</li>
+    </ol>
+    <figure class="post-fig">
+      <img src="../../assets/blog/marketing-report-flow.svg" width="960" height="560" alt="流程圖：費用申報表單與年度預算表，每月 1 日 9 點自動比對當月、年初至今、全年度三層數字，產出 8 個工作表的 Excel 月報與 Gmail 草稿，最後由人檢查後按寄出。">
+      <figcaption>月報自動化流程：兩份資料進來，報表和草稿出去，最後一步留給人。</figcaption>
+    </figure>
+
+    <h2>排程每個月照這 8 步跑</h2>
+    <ol class="plain">
+      <li><strong>先確認資料夾能寫入。</strong>沒人顧的排程，最常見的失敗不是算錯，是最後一刻檔案寫不進去，而且常常隔月才發現。甲公司真的發生過一次整個月沒產出，所以這一步被拉到最前面。</li>
+      <li><strong>算出要做哪個月。</strong>每月 1 日執行，分析的永遠是上個月；1 月執行時要回頭抓去年 12 月。</li>
+      <li><strong>讀年度預算表。</strong>攤成 4 個區別 × 12 個月的預算表；一次性費用（設備、平台年費、官網年費這類）落在哪個月，直接寫進規則，人工最容易漏的就是這種。</li>
+      <li><strong>讀費用申報表單。</strong>依表單填寫時間歸到月份，不看支出日期，確保每筆只算一次。</li>
+      <li><strong>算三層數字。</strong>當月實際和預算、年初至今累計、全年度剩餘可用，另外把廣告費拉出來單獨看。</li>
+      <li><strong>產出 Excel。</strong>所有數字都用公式，不寫死；字型、顏色、數字格式每個月都一樣。</li>
+      <li><strong>重算檢查。</strong>整份檔案重新計算，公式錯誤數要是 0；檔案確定寫進資料夾，才往下走。</li>
+      <li><strong>建立 Gmail 草稿。</strong>純文字和排版過的兩種版本都有，信末附報表位置和兩份來源資料的連結。只建草稿，不自動寄。</li>
+    </ol>
+
+    <h2>月報裡有哪 8 個工作表？</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">#</th><th scope="col">工作表</th><th scope="col">內容</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>摘要</td><td>當月、年初至今、全年度三層重點數字，加上依數據自動寫出的重點觀察</td></tr>
+          <tr><td>2</td><td>區別比對</td><td>4 個區別當月實際、預算、差異、執行率，附說明欄</td></tr>
+          <tr><td>3</td><td>年度矩陣</td><td>4 區別 × 12 個月預算，下方對照每月實際，當月欄位上色</td></tr>
+          <tr><td>4</td><td>年初至今累計</td><td>1 月到當月的累計實際和預算</td></tr>
+          <tr><td>5</td><td>區別年度總覽</td><td>年度預算、已執行、剩餘可用、執行率，加預算組成說明</td></tr>
+          <tr><td>6</td><td>月度趨勢</td><td>12 個月預算和實際的對照表，附折線圖</td></tr>
+          <tr><td>7</td><td>廣告費</td><td>筆數、合計、逐筆明細，保留一欄待填營收，用來算廣告效益</td></tr>
+          <tr><td>8</td><td>明細</td><td>當月所有費用紀錄，加合計列</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>實際跑出來的結果</h2>
+    <p>以 2026 年 7 月的報表為例：</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">項目</th><th scope="col">結果</th></tr></thead>
+        <tbody>
+          <tr><td>工作表</td><td>8 個</td></tr>
+          <tr><td>Excel 公式</td><td>138 條</td></tr>
+          <tr><td>公式錯誤</td><td>0</td></tr>
+          <tr><td>人工動作</td><td>1 次（檢查後按寄出）</td></tr>
+          <tr><td>估計省下時間</td><td>每月 2 到 3 小時</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>真正有價值的是報表自己抓出來的兩件事：</p>
+    <ul class="bullets">
+      <li>數位行銷每個月都編了廣告預算，但從年初到當月，執行率是 0，一塊都沒動。</li>
+      <li>有一個區別沒編預算，卻已經有支出，算是技術性超支。</li>
+    </ul>
+    <p>這種「該花沒花」「沒編卻花了」的事，手工月報裡很容易被大筆金額蓋過去。自動化省的是時間，換來的是看得見問題。</p>
+
+    <h2>三個踩過的坑</h2>
+    <ol class="plain">
+      <li><strong>權限沒先拿，整個月白跑。</strong>現在每次執行都先確認寫入權限，不假設上個月拿到的這個月還在；拿不到就改存暫存位置，並在信裡寫明要手動下載。</li>
+      <li><strong>重算通過不等於算對。</strong>公式範圍差一格，照樣零錯誤通過。所以先拿兩三條公式對過實際數字，再擴展成整張表。</li>
+      <li><strong>檔案沒寫進去，就不能建草稿。</strong>寧可沒有信，也不要寄出一封指向不存在檔案的信。檢查不過就停下來回報。</li>
+    </ol>
+
+    <h2>為什麼不讓 AI 直接寄信？</h2>
+    <p>技術上做得到，是刻意不做。AI 可以把信寫好，但對外的信，最後按寄出的要是人。報表資料有錯，停在草稿就還來得及改。</p>
+
+    <h2>哪種公司適合做？</h2>
+    <ul class="bullets">
+      <li>每月有固定報表要做，資料分在兩份以上的表單或試算表。</li>
+      <li>有年度預算要對實際支出：行銷費用、業務費用、專案成本、部門營運費用都適用。</li>
+      <li>報表每個月由不同人做，格式和算法對不起來。</li>
+    </ul>
+
+    <section class="post-faq" id="faq">
+      <h2>常見問題</h2>
+      <h3>行銷費用月報應該放哪些數字？</h3>
+      <p>至少三層：當月實際和預算的差異與執行率、年初至今的累計、全年度預算還剩多少可用。只看當月容易看錯，例如某個月執行率偏低，可能只是費用排在下半年。</p>
+      <h3>一筆費用要算在哪個月，看支出日期還是申報日期？</h3>
+      <p>統一看申報表單的填寫時間。支出日期是填表人自己打的，常有補填或打錯，會讓同一筆費用跨月重複算或漏掉。這條規則要寫在報表備註裡，看報表的人才不用猜。</p>
+      <h3>AI 可以幫我直接把月報寄出去嗎？</h3>
+      <p>做得到，但不這樣做。AI 只建立 Gmail 草稿，由負責人檢查後按寄出。對外的信最後按下去的要是人，資料有錯才不會直接寄到收件人手上。</p>
+      <h3>自動產出的 Excel，數字是寫死的還是公式？</h3>
+      <p>全部用 Excel 公式，不寫死結果。使用者改一個數字，整份報表跟著連動，接手的人也能自己調整。</p>
+      <h3>怎麼確定自動產出的 Excel 沒有算錯？</h3>
+      <p>產出後整份檔案重新計算一次，確認公式錯誤數是 0。重算通過只代表公式算得出來，不代表範圍正確，所以會先拿兩三條公式對過實際數值，再擴展成整張表。</p>
+      <h3>這套做法可以用在行銷以外的部門嗎？</h3>
+      <p>可以。架構是兩份資料來源、比對、分層彙總、產出報表、建立通知草稿，只要有預算和實際支出要對的部門都能套，例如業務費用、專案成本、部門營運費用。</p>
+      <h3>做一套月報自動化要多少錢？</h3>
+      <p>依資料來源和串接難易度報價，不公開固定價格。先填 3 分鐘<a href="../../intake/">問卷</a>，再用 LINE 聊 15 分鐘免費初診，確認問題出在哪，再報價。</p>
+    </section>
+
+    <aside class="post-next">
+      <p>這篇對應的工作包：<a href="../../packages/#pkg-report">行銷費用月報自動化（已完成）</a>。其他 13 個工作包在<a href="../../packages/">工作包頁</a>。</p>
+      <p>想知道你公司的月報能不能這樣做？LINE 搜尋 <a href="https://line.me/R/ti/p/@afr2819p" rel="noopener">@afr2819p</a> 直接問。</p>
+    </aside>
+  </div>
+</div>
+</article>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>現在就讓訂單發生</h2>
+    <a class="btn" href="../../intake/" rel="noopener">填問卷，預約免費初診</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 杰瑞的訂單廚房. 版權所有.</p>
+    <p class="footer-line"><a href="https://line.me/R/ti/p/@afr2819p" rel="noopener">LINE 官方帳號：@afr2819p</a></p>
+    <p class="footer-line"><a href="https://www.facebook.com/jerryplandesign" rel="noopener">Facebook 粉專</a>｜<a href="https://www.instagram.com/goodusenew/" rel="noopener">Instagram</a>｜<a href="https://www.threads.com/@goodusenew" rel="noopener">Threads</a></p>
+  </div>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

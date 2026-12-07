@@ -754,3 +754,35 @@ textarea.inp { resize: vertical; }
   .cat-nav a { width: 100%; }
   .pk-group { margin-bottom: 44px; }
 }
+
+/* ---------- 部落格 ---------- */
+.post-list { max-width: 760px; }
+.post-item { padding: 28px 0; border-bottom: 1px solid var(--line); }
+.post-item:first-child { padding-top: 0; }
+.post-item h2 { margin: 6px 0 10px; font-size: clamp(1.3rem, 2.6vw, 1.6rem); font-weight: 900; line-height: 1.45; }
+.post-item h2 a { color: var(--navy); text-decoration: none; }
+.post-item h2 a:hover { text-decoration: underline; }
+.post-item p { color: var(--text); }
+.post-item .more { display: inline-block; margin-top: 10px; font-weight: 700; color: var(--navy); text-decoration: none; border-bottom: 2px solid var(--orange); }
+.post-meta { font-size: 0.95rem; color: var(--muted); }
+.page-hero .post-meta { margin-top: 18px; color: var(--on-dark); }
+.page-hero .post-meta a, .crumbs a { color: #fff; }
+.crumbs { margin-bottom: 14px; font-size: 0.92rem; color: var(--on-dark); }
+.post .page-hero h1 { font-size: clamp(1.7rem, 4.2vw, 2.6rem); }
+.post-body h2 { margin: 48px 0 16px; padding-left: 14px; border-left: 6px solid var(--orange); font-size: clamp(1.35rem, 2.8vw, 1.7rem); font-weight: 900; line-height: 1.4; color: var(--navy); }
+.post-body h3 { margin: 28px 0 8px; font-size: 1.15rem; font-weight: 700; color: var(--navy); }
+.post-body > ul, .post-body > ol, .post-body .table-wrap, .post-body > figure { margin-bottom: 20px; }
+.post-body strong { color: var(--navy); }
+.tldr { padding: 22px 26px; background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--orange); border-radius: 12px; }
+.tldr h2 { margin: 0 0 10px; padding: 0; border: 0; font-size: 1.2rem; }
+.post-fig { margin: 8px 0 24px; }
+.post-fig img { display: block; width: 100%; border: 1px solid var(--line); border-radius: 12px; }
+.post-fig figcaption { margin-top: 8px; font-size: 0.92rem; color: var(--muted); }
+.table-wrap { overflow-x: auto; }
+.post-body table { width: 100%; border-collapse: collapse; background: #fff; font-size: 0.98rem; }
+.post-body th, .post-body td { padding: 10px 12px; text-align: left; vertical-align: top; border: 1px solid var(--line); }
+.post-body th { color: #fff; background: var(--navy); }
+.post-faq h3:first-of-type { margin-top: 8px; }
+.post-faq p { margin-bottom: 12px; }
+.post-next { margin-top: 40px; padding: 20px 24px; background: var(--mist); border-radius: 12px; }
+.post-next p + p { margin-top: 8px; }
