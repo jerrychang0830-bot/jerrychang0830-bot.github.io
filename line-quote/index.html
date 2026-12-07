@@ -27,6 +27,63 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://jerrychang0830-bot.github.io/line-quote/",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "LINE 自動估價系統適合哪些行業？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "適合「客人問價、老闆一句一句回」的到府服務業，例如清潔、到府維修、到府教學。只要報價有固定規則（坪數、屋況、服務類型），就能讓系統先回價格區間。杰瑞的訂單廚房主要服務南台灣的中小企業。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "客人在 LINE 問報價，系統怎麼自動回覆？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "客人輸入坪數、屋況等關鍵字，系統依業者給的估價規則試算，馬上回覆價格區間，並註明是系統估算、不是真人回覆。同一個需求不會重複報價。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "自動估價會不會報錯價？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "系統只回「價格區間」，最後價格還是業者確認或場勘後決定。估價規則由業者提供，系統不會自己編價格。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "LINE 智慧預約估價系統做好之後，要另外付伺服器月費嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不用。後端用 Google Apps Script 和業者自己的 Google 試算表，不另租伺服器，資料留在業者手上。LINE 官方帳號的方案費用由業者自付。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "這套 LINE 估價系統已經有人在用嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "有。已在真實營業的 LINE 官方帳號上線，累積修復 9 項實際營運問題，包括重複報價、多人同時留言卡住、數字判讀錯誤。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "LINE 智慧預約估價系統費用多少？多久可以上線？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "依串接工作的難易度報價。先填 3 分鐘問卷，再用 LINE 聊 15 分鐘免費初診，確認你的估價規則和現有 LINE 帳號後，再報價和排時程。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebPage",
@@ -108,6 +165,25 @@
       </div>
     </article>
     <p><a href="../cases/#case-line-quote">回案例頁</a>｜<a href="../packages/#pkg-line-quote">看工作包內容</a></p>
+  </div>
+</section>
+
+<section class="section section-tight" id="faq">
+  <div class="wrap prose">
+    <h2 class="sec-title">LINE 智慧預約估價系統常見問題</h2>
+    <h3>LINE 自動估價系統適合哪些行業？</h3>
+    <p>適合「客人問價、老闆一句一句回」的到府服務業，例如清潔、到府維修、到府教學。只要報價有固定規則（坪數、屋況、服務類型），就能讓系統先回價格區間。杰瑞的訂單廚房主要服務南台灣的中小企業。</p>
+    <h3>客人在 LINE 問報價，系統怎麼自動回覆？</h3>
+    <p>客人輸入坪數、屋況等關鍵字，系統依業者給的估價規則試算，馬上回覆價格區間，並註明是系統估算、不是真人回覆。同一個需求不會重複報價。</p>
+    <h3>自動估價會不會報錯價？</h3>
+    <p>系統只回「價格區間」，最後價格還是業者確認或場勘後決定。估價規則由業者提供，系統不會自己編價格。</p>
+    <h3>LINE 智慧預約估價系統做好之後，要另外付伺服器月費嗎？</h3>
+    <p>不用。後端用 Google Apps Script 和業者自己的 Google 試算表，不另租伺服器，資料留在業者手上。LINE 官方帳號的方案費用由業者自付。</p>
+    <h3>這套 LINE 估價系統已經有人在用嗎？</h3>
+    <p>有。已在真實營業的 LINE 官方帳號上線，累積修復 9 項實際營運問題，包括重複報價、多人同時留言卡住、數字判讀錯誤。</p>
+    <h3>LINE 智慧預約估價系統費用多少？多久可以上線？</h3>
+    <p>依串接工作的難易度報價。先填 3 分鐘<a href="../intake/">問卷</a>，再用 LINE 聊 15 分鐘免費初診，確認你的估價規則和現有 LINE 帳號後，再報價和排時程。</p>
+    <p>還有問題？LINE 搜尋 <a href="https://line.me/R/ti/p/@afr2819p" rel="noopener">@afr2819p</a> 直接問。</p>
   </div>
 </section>
 
