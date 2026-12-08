@@ -1,0 +1,116 @@
+/* 內頁樣式：與首頁同款。首頁不載入。 */
+:root{--dark:#17171a;--dark2:#232327;--light:#f5f5f7;--accent:#ff6a00;--accent2:#d94f00;--navy:#17171a;--navy-deep:#0f0f11;--ink:#17171a;--text:#2a2a2e;--muted:#5c5c63;--paper:#f5f5f7;--mist:#f5f5f7;--line:#e4e4e8;--orange:#ff6a00}
+body{background:var(--light)}
+.wrap{max-width:1200px}
+h1,h2,h3{font-weight:900}
+
+.site-header{position:fixed;left:0;right:0;top:16px;background:none;border:0}
+.site-header .bar{width:calc(100% - 32px);max-width:1280px;min-height:68px;padding:0 14px 0 32px;background:rgba(255,255,255,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.brand,.site-nav li a,.site-nav li a:hover,.site-nav li a[aria-current=page]{color:var(--ink)}
+.site-nav li a[aria-current=page],.site-nav li a:hover{border-bottom-color:var(--accent)}
+.btn{color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));border-radius:999px}
+.btn:hover{background:var(--accent2)}
+.nav-toggle{border:0;border-radius:999px;color:#fff;background:var(--dark)}
+
+
+[id]{scroll-margin-top:108px}
+:focus-visible{outline-color:var(--accent)!important}
+button.btn{border:0}
+.btn-navy,.btn-navy:hover{color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2))}
+
+.page-hero{padding:170px 0 84px;text-align:center;background:radial-gradient(circle at 50% 125%,#6b2f06,var(--dark) 62%)}
+.page-hero h1{font-size:clamp(2.1rem,5.6vw,4rem);line-height:1.25;text-wrap:balance}
+.page-hero .lead{margin-left:auto;margin-right:auto;color:#d6d6da}
+.page-hero .tags,.page-hero .post-meta{justify-content:center}
+.eyebrow{color:var(--accent)}
+.tags li{border-color:rgba(255,255,255,.28);background:rgba(255,255,255,.1)}
+.page-hero .hero-link{margin-top:30px;padding:13px 34px;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:999px}
+main>section.section:first-child{padding-top:150px}
+
+.section{padding:88px 0}
+.section-tight{padding:24px 0 88px}
+.section-alt{background:#fff;padding:80px 0}
+.sec-title{padding:0;border:0;color:var(--ink)}
+.section .wrap>.sec-title,.section>.sec-title{text-align:center}
+.section .prose>.sec-title,#intake .sec-title{text-align:left}
+.sec-lead{margin-left:auto;margin-right:auto;text-align:center}
+
+.card,.case,.flow>li{background:#fff;border:0;border-radius:24px;box-shadow:0 14px 40px rgba(0,0,0,.07)}
+.case{border-top:3px solid var(--accent);padding:36px}
+.card h3,.case-head h2,.kv dt,.client{color:var(--ink)}
+.client{color:var(--accent2)}
+.card .more,.card .more:hover{color:var(--accent2);border:0}
+.plan.featured{border:3px solid var(--accent)}
+.badge{color:#fff;background:var(--accent)}
+.status{border:0;background:#ececef;color:var(--muted)}
+.s-done,.s-part{background:var(--accent);color:#fff}
+.case-video{border:8px solid var(--dark);border-radius:28px}
+.pkg-video video{border-radius:18px}
+
+.pillar{padding:34px;background:linear-gradient(150deg,var(--dark),#33200f);border:0;border-top:3px solid var(--accent);border-radius:28px;color:#d6d6da}
+.pillar h2{color:#fff}
+.pillar p{color:#d6d6da}
+.years .big,.about-hero .eyebrow{color:var(--accent)}
+.flow>li{padding:32px 26px}
+.flow .step-no{font-size:3rem;color:var(--accent)}
+.plain li::before{background:var(--accent)}
+
+/* 工作包頁：深色區 */
+.section:has(.pk-group){background:var(--dark);color:#e8e8ea}
+.section:has(.pk-group) .pk-group-title{justify-content:center;color:#fff}
+.section:has(.pk-group) .pk-group-lead{text-align:center;color:#b9b9c0}
+.section:has(.pk-group) .pk-sub{padding:0;border:0;text-align:center;color:var(--accent)}
+.cat-nav{justify-content:center}
+.cat-nav a{color:#fff;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2)}
+.cat-nav a:hover{background:var(--accent)}
+.cat-nav a span,.pk-no{color:#fff;background:var(--accent)}
+.case.pkg{background:var(--dark2);color:#d6d6da;box-shadow:none}
+.pkg .case-head h2,.pkg .kv dt{color:#fff}
+.pkg .kv dt,.pkg .kv dd{border-color:rgba(255,255,255,.12)}
+.pkg a{color:var(--accent)}
+.pkg .pkg-video figcaption{color:#b9b9c0}
+
+/* 問卷 */
+#intake{padding:40px;background:#fff;border-radius:28px;box-shadow:0 14px 40px rgba(0,0,0,.07)}
+.q{color:var(--ink)}
+.inp{border-radius:14px}
+.inp:focus{border-color:var(--accent)}
+.opt{border-radius:14px;background:var(--light)}
+.opt input{accent-color:var(--accent)}
+
+/* FAQ、文章、部落格 */
+#faq .wrap{max-width:880px}
+.post-item{margin-bottom:20px;padding:30px 34px;background:#fff;border:0;border-radius:24px;box-shadow:0 14px 40px rgba(0,0,0,.07)}
+.post-item:first-child{padding-top:30px}
+.post-item h2 a,.post-body h3,.post-body strong{color:var(--ink)}
+.post-item .more{color:var(--accent2);border:0}
+.post-body h2{border-left-color:var(--accent);color:var(--ink)}
+.tldr,.post-next{border:0;border-radius:24px;background:#fff;box-shadow:0 14px 40px rgba(0,0,0,.07)}
+.tldr{border-top:3px solid var(--accent)}
+.tldr h2{border:0}
+.post-fig img{border-radius:20px}
+.post-body th{background:var(--dark)}
+
+.cta-band{padding:96px 0;background:radial-gradient(circle at 50% 120%,#6b2f06,var(--dark) 65%);color:#fff}
+.cta-band p{color:#d6d6da}
+.cta-band .btn,.cta-band .btn:hover{color:#fff;background:linear-gradient(135deg,var(--accent),var(--accent2));padding:18px 44px}
+.site-footer{background:#0f0f11}
+@media (max-width:1000px){
+  .site-header .bar{padding:10px 12px 10px 22px;border-radius:34px}
+  .js .site-nav{top:calc(100% + 8px);left:16px;right:16px;background:#fff;border:0;border-radius:24px;box-shadow:0 20px 40px rgba(0,0,0,.25)}
+}
+@media (max-width:640px){
+  .section,.section-tight{padding:60px 0}
+  .page-hero{padding:132px 0 56px}
+  main>section.section:first-child{padding-top:130px}
+  .panel-form,#intake{padding:26px 18px}
+  .case,.pkg{padding:24px 18px}
+}
+
+/* 文章欄寬與置中 */
+.wrap.prose{max-width:860px}
+.post-list{margin-left:auto;margin-right:auto}
+/* 驗食材頁首屏同樣用深色 */
+main>section.section:first-child:has(h1){color:#e8e8ea;background:radial-gradient(circle at 50% 125%,#6b2f06,#17171a 62%)}
+main>section.section:first-child h1.sec-title{color:#fff}
+main>section.section:first-child .plain li{border-color:rgba(255,255,255,.16)}
