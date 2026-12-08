@@ -1,0 +1,185 @@
+/* 首頁專用：溫暖在地視覺。只在 index.html 載入，不影響其他頁面。 */
+:root {
+  --navy: #6a3d22;
+  --navy-deep: #3f2416;
+  --ink: #2e1f16;
+  --orange: #e8821c;
+  --paper: #fbf3e4;
+  --mist: #f5e4c6;
+  --line: #e6d2ae;
+  --cream: #f9e0b4;
+  --text: #3b2a1f;
+  --muted: #6a5444;
+  --on-dark: #f6e8d2;
+  --terracotta: #b4530f;
+  --serif: "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+}
+
+body { background: var(--paper); }
+
+/* 標題改用襯線，帶手感 */
+.brand, .panel h1, .sec-title, .pk-group-title, .cta-band h2, .pillar h2 {
+  font-family: var(--serif);
+}
+.site-header { background: rgba(251, 243, 228, 0.96); border-bottom-color: var(--line); }
+.brand { color: var(--navy-deep); font-weight: 900; }
+.site-nav li a[aria-current="page"] { color: var(--navy-deep); border-bottom-width: 3px; }
+.btn, .btn-sm { border-radius: 999px; }
+.btn { box-shadow: 0 4px 0 #b9600f; transition: transform .15s, box-shadow .15s, background-color .15s; }
+.btn:hover { transform: translateY(2px); box-shadow: 0 2px 0 #b9600f; }
+.cta-band .btn { box-shadow: 0 4px 0 var(--navy-deep); }
+.cta-band .btn:hover { box-shadow: 0 2px 0 var(--navy-deep); }
+
+/* ---------- 首屏 ---------- */
+.hero {
+  position: relative;
+  padding: 88px 0 96px;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(232, 130, 28, 0.18) 0, transparent 38%),
+    radial-gradient(circle at 90% 85%, rgba(180, 83, 15, 0.14) 0, transparent 40%),
+    linear-gradient(180deg, var(--cream) 0%, var(--paper) 100%);
+}
+.panel {
+  max-width: 900px;
+  padding: 64px 48px 56px;
+  color: var(--text);
+  background: #fffaf0;
+  border: 2px solid #e9c98f;
+  border-radius: 32px;
+  box-shadow: 10px 10px 0 #f0c47e, 0 24px 48px rgba(106, 61, 34, 0.12);
+}
+.panel h1 {
+  color: var(--navy-deep);
+  font-weight: 900;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+}
+.panel .sub {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 6px 20px;
+  color: var(--navy-deep);
+  background: var(--mist);
+  border-radius: 999px;
+  font-size: clamp(0.95rem, 2vw, 1.15rem);
+}
+.stats { margin: 40px 0; padding: 28px 0 0; border-top: 2px dashed #e3c590; }
+.stats .num { font-family: var(--serif); color: var(--terracotta); }
+.stats .lab { color: var(--muted); }
+.hero-link { color: var(--navy-deep); border-bottom-color: var(--orange); margin-left: 18px; }
+.hero-link:hover { color: var(--terracotta); }
+.panel :focus-visible { outline-color: var(--navy-deep); }
+
+/* ---------- 區塊 ---------- */
+.section { padding: 88px 0; }
+.section-alt { background: var(--mist); }
+.sec-title {
+  padding-left: 0;
+  border-left: 0;
+  color: var(--navy-deep);
+  position: relative;
+  padding-bottom: 14px;
+}
+.sec-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 64px;
+  height: 6px;
+  background: var(--orange);
+  border-radius: 999px;
+}
+.sec-lead { margin-top: -12px; }
+.pk-group-title { color: var(--navy-deep); }
+.pk-no { color: #fff; background: var(--terracotta); font-family: var(--serif); }
+.pk-sub { color: var(--navy-deep); border-left-color: var(--orange); }
+
+/* ---------- 卡片 ---------- */
+.card {
+  background: #fffdf8;
+  border: 1px solid var(--line);
+  border-top: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(106, 61, 34, 0.08);
+  transition: transform .18s, box-shadow .18s;
+}
+.card:hover { transform: translateY(-3px); box-shadow: 0 12px 26px rgba(106, 61, 34, 0.14); }
+.card h3 { color: var(--navy-deep); }
+.pk-pain { color: var(--ink); }
+.card .more, .more-link { color: var(--terracotta); border-bottom-color: var(--orange); }
+.card .more:hover, .more-link:hover { color: var(--navy-deep); border-bottom-color: var(--navy-deep); }
+.pk-out span { color: var(--terracotta); }
+.pk-all { background: var(--navy-deep); border-color: var(--navy-deep); }
+.pk-all h3 { color: #fff; }
+.pk-all:hover { transform: none; }
+.status { border-color: var(--navy); }
+.s-plan { color: var(--navy-deep); background: #fff6e4; }
+.s-done { background: var(--navy); color: #fff; }
+.s-part { background: var(--orange); border-color: var(--orange); color: var(--ink); }
+
+.cat-nav a { color: var(--navy-deep); background: #fffdf8; border-color: var(--navy); }
+.cat-nav a:hover { color: #fff; background: var(--navy); }
+.cat-nav a span { color: #fff; background: var(--terracotta); }
+
+.case-video { border-radius: 20px; background: #2a1a10; }
+.demo .case-video { box-shadow: 0 14px 30px rgba(106, 61, 34, 0.22); }
+.demo figcaption strong { color: var(--navy-deep); }
+
+/* ---------- 流程 ---------- */
+.flow > li {
+  position: relative;
+  padding: 26px 22px 22px;
+  background: #fffdf8;
+  border: 1px solid var(--line);
+  border-top: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(106, 61, 34, 0.08);
+}
+.flow .step-no {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4em;
+  height: 2.4em;
+  margin-bottom: 10px;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  color: #fff;
+  background: var(--terracotta);
+  border-radius: 50%;
+}
+
+/* ---------- 常見問題 ---------- */
+#faq .prose h3 {
+  margin-top: 28px;
+  font-family: var(--serif);
+  font-weight: 900;
+  color: var(--navy-deep);
+}
+#faq .prose h3 { padding-left: 14px; border-left: 5px solid var(--orange); }
+#faq .prose p { padding-left: 19px; }
+#faq .prose a { color: var(--terracotta); text-underline-offset: 3px; }
+
+/* ---------- 行動呼籲與版尾 ---------- */
+.cta-band {
+  background:
+    radial-gradient(circle at 85% 20%, rgba(255, 255, 255, 0.22) 0, transparent 40%),
+    var(--orange);
+}
+.cta-band h2 { color: var(--ink); }
+.site-footer { background: var(--navy-deep); }
+
+@media (max-width: 640px) {
+  .hero { padding: 40px 0 48px; }
+  .panel { padding: 40px 22px 36px; border-radius: 24px; box-shadow: 6px 6px 0 #f0c47e, 0 16px 32px rgba(106, 61, 34, 0.12); }
+  .stats { padding-top: 24px; margin: 28px 0; }
+  .hero-link { display: table; margin: 18px auto 0; }
+  .section { padding: 60px 0; }
+  #faq .prose p { padding-left: 19px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn, .card { transition: none !important; }
+  .btn:hover, .card:hover { transform: none; }
+}
