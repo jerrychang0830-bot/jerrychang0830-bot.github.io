@@ -1,0 +1,28 @@
+# 杰瑞的訂單廚房
+
+> 南台灣（高雄、屏東、台東）製造業與傳產的行銷 × AI 導入顧問：行銷企劃、AI 導入與代操、企業內訓、影像製作。15 分鐘免費初診，陪跑到第一筆訂單。
+
+## 服務
+- 行銷企劃顧問：從市場定位到成交，找出訂單卡在哪。
+- AI 導入與代操：整理資料、跟進詢價、發內容交給 AI，不想自己顧，我代操。
+- 企業內訓：教你的團隊做 B2B 行銷、用 AI。
+- 影像製作：拍產品、拍現場，讓客戶看到你實際在做什麼。
+
+## 目前可用的工作包
+- LINE 智慧預約估價系統（已上線）
+- 行銷費用月報自動化（已完成）
+- LINE 加班申報自動化（部分上線）
+- 其餘 11 項規劃中
+
+## 頁面
+- [服務菜單](https://jerrychang0830-bot.github.io/services/)
+- [診斷服務](https://jerrychang0830-bot.github.io/diagnosis/)
+- [工作包](https://jerrychang0830-bot.github.io/packages/)
+- [案例](https://jerrychang0830-bot.github.io/cases/)
+- [LINE 智慧預約估價系統](https://jerrychang0830-bot.github.io/line-quote/)
+- [部落格](https://jerrychang0830-bot.github.io/blog/)
+- [關於杰瑞](https://jerrychang0830-bot.github.io/about/)
+- [初診前問卷](https://jerrychang0830-bot.github.io/intake/)
+
+## 聯絡
+- LINE 官方帳號：@afr2819p https://line.me/R/ti/p/@afr2819p
