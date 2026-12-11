@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LINE 智慧預約估價系統 | 杰瑞的訂單廚房</title>
-<meta name="description" content="客人在 LINE 輸入坪數、屋況，系統即時回覆估價區間；完工後自動發驗收確認，客人回覆即結案。已在真實營業 LINE 官方帳號運作。">
+<meta name="description" content="客人在 LINE 輸入坪數、屋況，系統即時回覆估價區間；完工後業者打「驗收」，系統發確認給客人，客人回覆「確認」即留紀錄。已在真實營業 LINE 官方帳號運作。">
 <meta property="og:site_name" content="杰瑞的訂單廚房">
 <meta property="og:type" content="website">
 <meta property="og:title" content="LINE 智慧預約估價系統 | 杰瑞的訂單廚房">
-<meta property="og:description" content="客人在 LINE 輸入坪數、屋況，系統即時回覆估價區間；完工後自動發驗收確認，客人回覆即結案。已在真實營業 LINE 官方帳號運作。">
+<meta property="og:description" content="客人在 LINE 輸入坪數、屋況，系統即時回覆估價區間；完工後業者打「驗收」，系統發確認給客人，客人回覆「確認」即留紀錄。已在真實營業 LINE 官方帳號運作。">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:image" content="https://jerrychang0830-bot.github.io/assets/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -68,7 +68,7 @@
       "name": "這套 LINE 估價系統已經有人在用嗎？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "有。已在真實營業的 LINE 官方帳號上線，累積修復 9 項實際營運問題，包括重複報價、多人同時留言卡住、數字判讀錯誤。"
+        "text": "有。已在真實營業的 LINE 官方帳號上線，上線後已修正重複報價、坪數判讀錯誤、多人同時留言卡住等問題。"
       }
     },
     {
@@ -90,7 +90,7 @@
       "@type": "WebPage",
       "name": "LINE 智慧預約估價系統",
       "url": "https://jerrychang0830-bot.github.io/line-quote/",
-      "description": "客人在 LINE 輸入坪數、屋況，系統即時回覆估價區間；完工後自動發驗收確認，客人回覆即結案。已在真實營業 LINE 官方帳號運作。",
+      "description": "客人在 LINE 輸入坪數、屋況，系統即時回覆估價區間；完工後業者打「驗收」，系統發確認給客人，客人回覆「確認」即留紀錄。已在真實營業 LINE 官方帳號運作。",
       "inLanguage": "zh-Hant-TW",
       "isPartOf": {"@type": "WebSite", "name": "杰瑞的訂單廚房", "url": "https://jerrychang0830-bot.github.io/"}
     },
@@ -135,12 +135,13 @@
 <a class="skip" href="#main">跳到主要內容</a>
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="../">杰瑞的訂單廚房</a>
+    <a class="brand" href="../"><img src="../assets/logo.png" alt="">杰瑞的訂單廚房</a>
+    <a class="btn btn-sm top-cta" href="../intake/">免費初診</a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">選單</button>
     <nav id="site-nav" class="site-nav" aria-label="主選單">
       <ul>
         <li><a href="../">首頁</a></li>
-        <li><a href="../services/">服務與收費</a></li>
+        <li><a href="../services/">服務菜單</a></li>
         <li><a href="../diagnosis/">驗食材（診斷服務）</a></li>
         <li><a href="../cases/">案例</a></li>
         <li><a href="../packages/">工作包</a></li>
@@ -155,7 +156,7 @@
 <section class="page-hero">
   <div class="wrap">
     <h1>LINE 智慧預約估價系統</h1>
-    <p class="lead">客人在 LINE 輸入坪數、屋況，系統即時回覆估價區間；完工後自動發驗收確認，客人回覆「確認」即結案。</p>
+    <p class="lead">客人在 LINE 輸入坪數、屋況，系統即時回覆估價區間；完工後業者打「驗收」，系統發確認給客人，客人回覆「確認」即留紀錄。</p>
   </div>
 </section>
 
@@ -178,13 +179,13 @@
   <dt>問題</dt>
   <dd>客人在LINE詢問報價，業者沒空時只能等回覆；同一位客人重複問，容易被重複報價或漏接。</dd>
   <dt>做法</dt>
-  <dd>客人輸入坪數、屋況等關鍵字，系統自動判讀並即時回覆估算價格區間；服務完成後自動發送驗收確認訊息，客人回覆「確認」即完成結案，不需業者手動追蹤。</dd>
+  <dd>客人輸入坪數、屋況等關鍵字，系統自動判讀並即時回覆估算價格區間；完工後業者打「驗收」指令，系統發確認訊息給客人，客人回覆「確認」即留下紀錄。</dd>
   <dt>已上線並驗證</dt>
-  <dd><ul class="bullets"><li>自動估價：即時解析關鍵字並回覆價格區間</li><li>防重複報價：同一需求不會重複估算</li><li>驗收確認自動化：完工後自動發送，客人回覆即結案</li><li>AI揭露語句：估價訊息註明為系統估算，非真人回覆</li></ul></dd>
+  <dd><ul class="bullets"><li>自動估價：即時解析關鍵字並回覆價格區間</li><li>防重複報價：同一需求不會重複估算</li><li>驗收留紀錄：業者打「驗收」，系統發確認給客人，客人回覆「確認」即留紀錄</li><li>AI揭露語句：估價訊息註明為系統估算，非真人回覆</li></ul></dd>
   <dt>不含</dt>
   <dd><ul class="bullets"><li>保證成交數</li><li>到府場勘與現場議價</li><li>與金流／電子發票串接</li></ul></dd>
   <dt>目前狀態</dt>
-  <dd>已於真實營業LINE官方帳號上線運作，累積修復 9 項生產環境問題。影片畫面為示範資料，非特定客戶實績。</dd>
+  <dd>已於真實營業LINE官方帳號上線運作，上線後已修正重複報價、坪數判讀錯誤、多人同時留言卡住等問題。影片畫面為示範資料，非特定客戶實績。</dd>
   <dt>費用</dt>
   <dd>視串接工作難易度報價，先約 15 分鐘 LINE 免費初診。</dd>
 </dl>
@@ -206,7 +207,7 @@
     <h3>LINE 智慧預約估價系統做好之後，要另外付伺服器月費嗎？</h3>
     <p>不用。後端用 Google Apps Script 和業者自己的 Google 試算表，不另租伺服器，資料留在業者手上。LINE 官方帳號的方案費用由業者自付。</p>
     <h3>這套 LINE 估價系統已經有人在用嗎？</h3>
-    <p>有。已在真實營業的 LINE 官方帳號上線，累積修復 9 項實際營運問題，包括重複報價、多人同時留言卡住、數字判讀錯誤。</p>
+    <p>有。已在真實營業的 LINE 官方帳號上線，上線後已修正重複報價、坪數判讀錯誤、多人同時留言卡住等問題。</p>
     <h3>LINE 智慧預約估價系統費用多少？多久可以上線？</h3>
     <p>依串接工作的難易度報價。先填 3 分鐘<a href="../intake/">問卷</a>，再用 LINE 聊 15 分鐘免費初診，確認你的估價規則和現有 LINE 帳號後，再報價和排時程。</p>
     <p>還有問題？LINE 搜尋 <a href="https://line.me/R/ti/p/@afr2819p" rel="noopener">@afr2819p</a> 直接問。</p>
@@ -215,7 +216,7 @@
 
 <section class="cta-band">
   <div class="wrap">
-    <h2>現在就讓訂單發生</h2>
+    <h2>訂單卡在哪？先聊 15 分鐘</h2>
     <a class="btn" href="../intake/" rel="noopener">填問卷，預約免費初診</a>
   </div>
 </section>
