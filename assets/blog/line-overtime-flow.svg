@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 700" role="img" aria-labelledby="t d">
+<title id="t">LINE 加班申報自動化流程圖</title>
+<desc id="d">已上線的流程：員工在 LINE 群組打字報加班，官方帳號收到訊息，系統讀出日期、時數、事由與申請人，寫進試算表後回群組確認。開發中：跟系統填單比對、異常通知、月度彙總。</desc>
+<style>
+text{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;fill:#1F3331}
+.h{font-size:21px;font-weight:900;fill:#00594C}
+.s{font-size:17px;fill:#5A6F6C}
+.box{fill:#fff;stroke:#CBE9E2;stroke-width:2}
+.top{fill:#00594C}
+.ar{stroke:#009B85;stroke-width:4;fill:none;marker-end:url(#m)}
+</style>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#009B85"/></marker></defs>
+<rect width="420" height="700" fill="#FFFFFF"/>
+<text x="20" y="36" class="h">已上線</text>
+<rect x="20" y="60" width="380" height="74" rx="12" class="box"/><rect x="20" y="60" width="8" height="74" rx="4" class="top"/>
+<text x="44" y="91" class="h">員工在群組打字</text><text x="44" y="118" class="s">照平常的說法發訊息</text>
+<path d="M210 136 L210 156" class="ar"/>
+<rect x="20" y="162" width="380" height="74" rx="12" class="box"/><rect x="20" y="162" width="8" height="74" rx="4" class="top"/>
+<text x="44" y="193" class="h">官方帳號收到訊息</text><text x="44" y="220" class="s">帳號要先加進群組</text>
+<path d="M210 238 L210 258" class="ar"/>
+<rect x="20" y="264" width="380" height="74" rx="12" class="box"/><rect x="20" y="264" width="8" height="74" rx="4" class="top"/>
+<text x="44" y="295" class="h">系統讀出內容</text><text x="44" y="322" class="s">日期、時數、事由、申請人</text>
+<path d="M210 340 L210 360" class="ar"/>
+<rect x="20" y="366" width="380" height="74" rx="12" class="box"/><rect x="20" y="366" width="8" height="74" rx="4" class="top"/>
+<text x="44" y="397" class="h">寫進試算表</text><text x="44" y="424" class="s">每筆帶訊息時間</text>
+<path d="M210 442 L210 462" class="ar"/>
+<rect x="20" y="468" width="380" height="74" rx="12" class="box"/><rect x="20" y="468" width="8" height="74" rx="4" class="top"/>
+<text x="44" y="499" class="h">回群組確認</text><text x="44" y="526" class="s">員工當場看得到</text>
+<text x="20" y="586" class="h">開發中（尚未上線）</text>
+<rect x="20" y="604" width="380" height="80" rx="12" fill="#F7FAF9" stroke="#5A6F6C" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="44" y="638" class="s">跟系統填單比對、異常通知、</text><text x="44" y="664" class="s">月度彙總</text>
+</svg>

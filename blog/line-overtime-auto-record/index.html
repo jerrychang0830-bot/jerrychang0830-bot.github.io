@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>行政翻 LINE 群組找加班？讓系統自動記進試算表 | 杰瑞的訂單廚房</title>
+<meta name="description" content="LINE 加班申報自動化讓員工照樣在群組打字報加班，系統讀出日期、時數、事由，記進 Google 試算表並回覆確認。接收、判讀、寫入已上線；跟系統填單比對、異常通知、月度彙總開發中。">
+<meta property="og:site_name" content="杰瑞的訂單廚房">
+<meta property="og:type" content="article">
+<meta property="og:title" content="行政翻 LINE 群組找加班？讓系統自動記進試算表">
+<meta property="og:description" content="LINE 加班申報自動化讓員工照樣在群組打字報加班，系統讀出日期、時數、事由，記進 Google 試算表並回覆確認。接收、判讀、寫入已上線；跟系統填單比對、異常通知、月度彙總開發中。">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://jerrychang0830-bot.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="杰瑞的訂單廚房｜行銷 × AI 導入顧問，專治南台灣製造業的接單斷層">
+<meta property="article:published_time" content="2026-12-16">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://jerrychang0830-bot.github.io/assets/og.jpg">
+<link rel="canonical" href="https://jerrychang0830-bot.github.io/blog/line-overtime-auto-record/">
+<meta property="og:url" content="https://jerrychang0830-bot.github.io/blog/line-overtime-auto-record/">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../assets/inner.css">
+<style>
+.post-cta{display:flex;flex-direction:column;gap:10px;margin:20px 0;max-width:440px}
+.post-cta .btn{display:block;text-align:center;width:100%;margin-top:0}
+.post-cta .cta-note{margin:4px 0 0;font-size:.92rem;color:var(--muted)}
+.post-fig.narrow{max-width:440px}
+.id-copy{font-weight:700;letter-spacing:.02em}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "行政翻 LINE 群組找加班？讓系統自動記進試算表",
+  "description": "LINE 加班申報自動化讓員工照樣在群組打字報加班，系統讀出日期、時數、事由，記進 Google 試算表並回覆確認。接收、判讀、寫入已上線；跟系統填單比對、異常通知、月度彙總開發中。",
+  "url": "https://jerrychang0830-bot.github.io/blog/line-overtime-auto-record/",
+  "mainEntityOfPage": "https://jerrychang0830-bot.github.io/blog/line-overtime-auto-record/",
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "inLanguage": "zh-Hant-TW",
+  "image": [
+    "https://jerrychang0830-bot.github.io/assets/blog/line-overtime-flow.svg",
+    "https://jerrychang0830-bot.github.io/assets/og.jpg"
+  ],
+  "keywords": "LINE 加班申報, 加班申報自動化, LINE 群組加班登記, Google 試算表, 加班紀錄",
+  "author": {
+    "@type": "Person",
+    "name": "杰瑞",
+    "url": "https://jerrychang0830-bot.github.io/about/"
+  },
+  "publisher": {
+    "@type": "ProfessionalService",
+    "name": "杰瑞的訂單廚房",
+    "url": "https://jerrychang0830-bot.github.io/"
+  },
+  "about": {
+    "@type": "Service",
+    "name": "LINE 加班申報自動化",
+    "url": "https://jerrychang0830-bot.github.io/packages/#pkg-overtime",
+    "provider": {
+      "@type": "ProfessionalService",
+      "name": "杰瑞的訂單廚房",
+      "url": "https://jerrychang0830-bot.github.io/"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://jerrychang0830-bot.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "部落格",
+      "item": "https://jerrychang0830-bot.github.io/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "LINE 加班申報自動化",
+      "item": "https://jerrychang0830-bot.github.io/blog/line-overtime-auto-record/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://jerrychang0830-bot.github.io/blog/line-overtime-auto-record/",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "用 LINE 加班申報自動化，員工要裝新軟體嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不用。使用 LINE 加班申報自動化，員工照常在公司群組打字報加班，不必為了登記另外下載或填表單。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "員工報加班的寫法不一樣，系統讀得到嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "常見寫法讀得到，例如「今天加班2小時」。寫得太口語、讀不出時數的訊息，系統會標記起來讓人工確認。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "群組聊天會不會全部被記下來？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不會。LINE 加班申報自動化用關鍵字過濾群組閒聊，符合加班關鍵字的訊息才會寫進試算表。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "系統怎麼知道這句話是誰講的？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "系統第一次收到某位員工的訊息時，先記下 LINE 暱稱；管理者補上姓名、工號、部門後，之後自動帶出。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "可以自動跟公司的加班系統比對嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "目前還不行。系統填單比對、異常通知和月度彙總仍在開發中，做比對前要先確認公司系統能匯出資料。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "加班紀錄放在哪裡？要另外架主機嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "加班紀錄寫進 Google 試算表，不用另外架主機或租伺服器，管理者打開試算表就能查每一筆紀錄。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "做一套加班登記要多少錢？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "依難易度報價，先免費初診（問卷→LINE 15 分鐘）後報價。初診會先看群組的報法和公司現有系統。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../../"><img src="../../assets/logo.png" alt="">杰瑞的訂單廚房</a>
+    <a class="btn btn-sm top-cta" href="../../intake/">免費初診</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">選單</button>
+    <nav id="site-nav" class="site-nav" aria-label="主選單">
+      <ul>
+        <li><a href="../../">首頁</a></li>
+        <li><a href="../../services/">服務菜單</a></li>
+        <li><a href="../../diagnosis/">驗食材（診斷服務）</a></li>
+        <li><a href="../../cases/">案例</a></li>
+        <li><a href="../../packages/">工作包</a></li>
+        <li><a href="../" aria-current="page">部落格</a></li>
+        <li><a href="../../about/">關於杰瑞</a></li>
+      </ul>
+      <a class="btn btn-sm" href="../../intake/" rel="noopener">免費初診</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="post">
+<header class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="麵包屑"><a href="../../">首頁</a> ／ <a href="../">部落格</a> ／ LINE 加班申報自動化</nav>
+    <h1>行政翻 LINE 群組找加班？讓系統自動記進試算表</h1>
+    <p class="post-meta">作者：<a href="../../about/">杰瑞</a>｜發布與更新：<time datetime="2026-12-16">2026 年 12 月 16 日</time>｜對應工作包：<a href="../../packages/#pkg-overtime">LINE 加班申報自動化</a></p>
+  </div>
+</header>
+
+<div class="section">
+  <div class="wrap prose post-body">
+    <aside class="tldr" aria-label="重點摘要">
+      <h2>先講結論</h2>
+      <ul class="bullets">
+        <li>問題：加班在群組講一次、系統填一次，還要人工比對。</li>
+        <li>做法：LINE 加班申報自動化把群組裡的加班訊息自動記進試算表。</li>
+        <li>現況：LINE 加班申報自動化部分上線，系統填單比對開發中。</li>
+      </ul>
+    </aside>
+
+    <div class="post-cta">
+      <a class="btn" href="../../intake/">填 3 分鐘問卷，約免費初診</a>
+      <a class="btn btn-navy" href="https://line.me/R/ti/p/@afr2819p" rel="noopener">直接加 LINE 問加班登記</a>
+      <p class="cta-note">直接加 LINE 傳訊息，一樣先做 15 分鐘免費初診，再依難易度報價。</p>
+    </div>
+
+    <h2>群組裡報加班，為什麼還要人工對？</h2>
+    <p>員工先在 LINE 群組講一次加班，再進系統填一次單，兩邊對不對得上，還得靠行政一筆一筆比。</p>
+    <p>以下是常見情境，不是特定客戶的案例：</p>
+    <ul class="bullets">
+      <li>群組講了，系統忘了填。</li>
+      <li>系統填了，群組沒人提。</li>
+      <li>加班訊息被聊天洗掉。</li>
+    </ul>
+
+    <h2>LINE 加班申報自動化是什麼？</h2>
+    <p>LINE 加班申報自動化是把群組裡的加班訊息記進試算表的系統，給用群組報加班的公司用。</p>
+    <p>目前狀態是<strong>部分上線</strong>。能用和還沒好的功能，下面分開寫。</p>
+    <p>完整交付內容看<a href="../../packages/#pkg-overtime">工作包頁的加班申報說明</a>。</p>
+
+    <h2>員工打一句話，系統怎麼記下來？</h2>
+    <p>員工照平常在群組打字就好，系統讀出日期、時數和事由，寫進試算表，再回群組確認收到。</p>
+    <ol class="plain">
+      <li><strong>員工照常發訊息。</strong>不用另開表單。</li>
+      <li><strong>官方帳號收訊息。</strong>帳號先加進群組。</li>
+      <li><strong>系統讀內容。</strong>日期、時數、事由。</li>
+      <li><strong>對上是誰。</strong>帶出申請人姓名。</li>
+      <li><strong>寫進試算表。</strong>每筆帶訊息時間。</li>
+      <li><strong>回群組確認。</strong>員工當場看得到。</li>
+    </ol>
+    <figure class="post-fig narrow">
+      <img src="../../assets/blog/line-overtime-flow.svg" width="420" height="700" alt="流程圖：員工在 LINE 群組打字報加班，官方帳號收到訊息，系統讀出日期、時數、事由與申請人，寫進試算表後回群組確認。跟系統填單比對、異常通知、月度彙總仍在開發中。">
+      <figcaption>流程文字版：群組打字、帳號收訊、系統判讀、寫進試算表、回覆確認。比對、通知、彙總開發中。</figcaption>
+    </figure>
+
+    <h2>什麼樣的寫法，系統讀得懂？</h2>
+    <p>寫清楚哪一天、做幾小時、為了什麼事，系統就讀得懂；講得太籠統，就會標記起來要人工確認。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">員工打的字</th><th scope="col">系統記成</th></tr></thead>
+        <tbody>
+          <tr><td>今天加班2小時,趕月報表</td><td>當天、2 小時、趕月報表</td></tr>
+          <tr><td>明天要加班,晚上7點到10點,系統上線</td><td>隔天、3 小時、系統上線</td></tr>
+          <tr><td>今天加班弄到很晚</td><td>讀不出時數，標記要人工確認</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>哪些功能能用，哪些還在開發？</h2>
+    <p>接收、判讀、寫入試算表三件事已經上線；跟系統填單比對、異常通知、月度彙總還在開發中。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">功能</th><th scope="col">目前狀態</th></tr></thead>
+        <tbody>
+          <tr><td>自動接收群組訊息</td><td>已上線</td></tr>
+          <tr><td>讀出日期、時數、事由</td><td>已上線</td></tr>
+          <tr><td>對上申請人姓名</td><td>已上線</td></tr>
+          <tr><td>寫進試算表、回覆確認</td><td>已上線</td></tr>
+          <tr><td>跟系統填單比對</td><td>開發中</td></tr>
+          <tr><td>異常自動通知承辦人</td><td>開發中</td></tr>
+          <tr><td>每月加班彙總表</td><td>開發中</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="post-cta">
+      <a class="btn" href="../../intake/">帶著現在的報法，填問卷約初診</a>
+      <p class="cta-note">或<a href="https://line.me/R/ti/p/@afr2819p" rel="noopener">加 LINE 說一下你們怎麼報加班</a>。</p>
+    </div>
+
+    <h2>行政和老闆少掉哪一步？</h2>
+    <p>少掉的是整理群組加班訊息這一步，紀錄會自己進試算表；跟系統填單的比對目前仍是人工。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">要做的事</th><th scope="col">原本</th><th scope="col">現在</th></tr></thead>
+        <tbody>
+          <tr><td>找加班訊息</td><td>往回翻群組</td><td>打開試算表看</td></tr>
+          <tr><td>記日期和時數</td><td>人工整理</td><td>系統自動寫入</td></tr>
+          <tr><td>回覆員工收到</td><td>有人回才知道</td><td>群組自動確認</td></tr>
+          <tr><td>比對系統填單</td><td>人工比對</td><td>仍要人工</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>這套系統做不到哪些事？</h2>
+    <p>LINE 加班申報自動化讀不到私人聊天和加入前的舊訊息，沒加官方帳號的群組也讀不到。</p>
+    <ul class="bullets">
+      <li>一個群組只能放一個官方帳號。</li>
+      <li>不會幫員工填公司原本的系統。</li>
+      <li>沒有主管線上簽核。</li>
+      <li>不算加班費。</li>
+    </ul>
+
+    <h2>哪種公司適合做？</h2>
+    <p>員工本來就在 LINE 群組報加班、事後還要有人花時間整理那些訊息的公司，最用得上這套。</p>
+    <ul class="bullets">
+      <li>加班習慣先在群組講。</li>
+      <li>行政固定要整理這些訊息。</li>
+      <li>公司同意官方帳號進群組。</li>
+    </ul>
+    <p><strong>不適合</strong>：公司不用群組報加班，或群組不能加官方帳號。</p>
+
+    <h2>初診前要先準備什麼？</h2>
+    <p>初診前準備好群組常見的加班報法和員工名單，再問清楚公司現有的加班系統能不能匯出資料。</p>
+    <ul class="bullets">
+      <li>常見的加班寫法幾句。</li>
+      <li>員工姓名、工號、部門。</li>
+      <li>現有系統能否匯出 Excel。</li>
+      <li>群組有沒有其他官方帳號。</li>
+    </ul>
+    <p>導入前要先告訴員工：群組裡的加班訊息會被記錄。</p>
+    <p>依難易度報價，先免費初診（問卷→LINE 15 分鐘）後報價。</p>
+
+    <section class="post-faq" id="faq">
+      <h2>常見問題</h2>
+      <h3>用 LINE 加班申報自動化，員工要裝新軟體嗎？</h3>
+      <p>不用。使用 LINE 加班申報自動化，員工照常在公司群組打字報加班，不必為了登記另外下載或填表單。</p>
+      <h3>員工報加班的寫法不一樣，系統讀得到嗎？</h3>
+      <p>常見寫法讀得到，例如「今天加班2小時」。寫得太口語、讀不出時數的訊息，系統會標記起來讓人工確認。</p>
+      <h3>群組聊天會不會全部被記下來？</h3>
+      <p>不會。LINE 加班申報自動化用關鍵字過濾群組閒聊，符合加班關鍵字的訊息才會寫進試算表。</p>
+      <h3>系統怎麼知道這句話是誰講的？</h3>
+      <p>系統第一次收到某位員工的訊息時，先記下 LINE 暱稱；管理者補上姓名、工號、部門後，之後自動帶出。</p>
+      <h3>可以自動跟公司的加班系統比對嗎？</h3>
+      <p>目前還不行。系統填單比對、異常通知和月度彙總仍在開發中，做比對前要先確認公司系統能匯出資料。</p>
+      <h3>加班紀錄放在哪裡？要另外架主機嗎？</h3>
+      <p>加班紀錄寫進 Google 試算表，不用另外架主機或租伺服器，管理者打開試算表就能查每一筆紀錄。</p>
+      <h3>做一套加班登記要多少錢？</h3>
+      <p>依難易度報價，先免費初診（問卷→LINE 15 分鐘）後報價。初診會先看群組的報法和公司現有系統。</p>
+    </section>
+
+    <aside class="post-next">
+      <p>這篇對應的工作包：<a href="../../packages/#pkg-overtime">LINE 加班申報自動化（部分上線）</a>。</p>
+      <p>同樣在省人工比對：<a href="../marketing-report-automation/">行銷費用月報自動化的實作紀錄</a>。</p>
+      <div class="post-cta">
+        <a class="btn" href="../../intake/">填問卷，看能否自動登記</a>
+        <a class="btn btn-navy" href="https://line.me/R/ti/p/@afr2819p" rel="noopener">直接加 LINE：@afr2819p</a>
+        <p class="cta-note">傳訊息後同樣先做 15 分鐘免費初診，再依難易度報價。</p>
+      </div>
+      <p>LINE ID：<span class="id-copy">@afr2819p</span>（手機長按可複製）</p>
+    </aside>
+  </div>
+</div>
+</article>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>訂單卡在哪？先聊 15 分鐘</h2>
+    <a class="btn" href="../../intake/" rel="noopener">填問卷，預約免費初診</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 杰瑞的訂單廚房. 版權所有.</p>
+    <p class="footer-line"><a href="https://line.me/R/ti/p/@afr2819p" rel="noopener">LINE 官方帳號：@afr2819p</a></p>
+    <p class="footer-line"><a href="https://www.facebook.com/jerryplandesign" rel="noopener">Facebook 粉專</a>｜<a href="https://www.instagram.com/goodusenew/" rel="noopener">Instagram</a>｜<a href="https://www.threads.com/@goodusenew" rel="noopener">Threads</a></p>
+  </div>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>
