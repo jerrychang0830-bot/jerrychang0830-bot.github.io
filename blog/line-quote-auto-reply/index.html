@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>客人在 LINE 問價沒人回？讓系統先報價格區間 | 杰瑞的訂單廚房</title>
+<meta name="description" content="LINE 智慧預約估價系統是替到府服務業做的自動回價工具：客人在 LINE 輸入坪數、屋況，系統馬上回價格區間，完工後還能發驗收確認。已在真實營業的 LINE 官方帳號上線，最後價格仍由老闆確認。">
+<meta property="og:site_name" content="杰瑞的訂單廚房">
+<meta property="og:type" content="article">
+<meta property="og:title" content="客人在 LINE 問價沒人回？讓系統先報價格區間">
+<meta property="og:description" content="LINE 智慧預約估價系統是替到府服務業做的自動回價工具：客人在 LINE 輸入坪數、屋況，系統馬上回價格區間，完工後還能發驗收確認。已在真實營業的 LINE 官方帳號上線，最後價格仍由老闆確認。">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://jerrychang0830-bot.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="杰瑞的訂單廚房｜行銷 × AI 導入顧問，專治南台灣製造業的接單斷層">
+<meta property="article:published_time" content="2026-12-16">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://jerrychang0830-bot.github.io/assets/og.jpg">
+<link rel="canonical" href="https://jerrychang0830-bot.github.io/blog/line-quote-auto-reply/">
+<meta property="og:url" content="https://jerrychang0830-bot.github.io/blog/line-quote-auto-reply/">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../assets/inner.css">
+<style>
+.post-cta{display:flex;flex-direction:column;gap:10px;margin:20px 0;max-width:440px}
+.post-cta .btn{display:block;text-align:center;width:100%}
+.post-cta .cta-note{margin:4px 0 0;font-size:.92rem;color:var(--muted)}
+.id-copy{font-weight:700;letter-spacing:.02em}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "客人在 LINE 問價沒人回？讓系統先報價格區間",
+  "description": "LINE 智慧預約估價系統是替到府服務業做的自動回價工具：客人在 LINE 輸入坪數、屋況，系統馬上回價格區間，完工後還能發驗收確認。已在真實營業的 LINE 官方帳號上線，最後價格仍由老闆確認。",
+  "url": "https://jerrychang0830-bot.github.io/blog/line-quote-auto-reply/",
+  "mainEntityOfPage": "https://jerrychang0830-bot.github.io/blog/line-quote-auto-reply/",
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "inLanguage": "zh-Hant-TW",
+  "image": [
+    "https://jerrychang0830-bot.github.io/assets/blog/line-quote-flow.svg",
+    "https://jerrychang0830-bot.github.io/assets/og.jpg"
+  ],
+  "keywords": "LINE 自動估價, LINE 智慧預約估價系統, LINE 官方帳號報價, 到府服務業, 驗收確認, 防重複報價",
+  "author": {
+    "@type": "Person",
+    "name": "杰瑞",
+    "url": "https://jerrychang0830-bot.github.io/about/"
+  },
+  "publisher": {
+    "@type": "ProfessionalService",
+    "name": "杰瑞的訂單廚房",
+    "url": "https://jerrychang0830-bot.github.io/"
+  },
+  "about": {
+    "@type": "Service",
+    "name": "LINE 智慧預約估價系統",
+    "url": "https://jerrychang0830-bot.github.io/packages/#pkg-line-quote",
+    "provider": {
+      "@type": "ProfessionalService",
+      "name": "杰瑞的訂單廚房",
+      "url": "https://jerrychang0830-bot.github.io/"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://jerrychang0830-bot.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "部落格",
+      "item": "https://jerrychang0830-bot.github.io/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "LINE 智慧預約估價系統",
+      "item": "https://jerrychang0830-bot.github.io/blog/line-quote-auto-reply/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://jerrychang0830-bot.github.io/blog/line-quote-auto-reply/",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "LINE 自動估價適合哪些生意？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "適合客人問價、老闆一句一句回的到府服務業，例如清潔、到府維修、到府教學。前提是報價有固定規則，像是依坪數、屋況、服務類型來算。報價全憑現場判斷的生意不適合。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "客人在 LINE 輸入什麼，系統才會回價格？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "客人輸入坪數、屋況等關鍵字，系統依老闆提供的估價規則試算，馬上回覆價格區間。訊息裡會註明這是系統估算，不是真人回覆。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "自動估價會不會報錯價？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "系統只回價格區間，最後價格由老闆確認或場勘後決定。估價規則由老闆提供，系統不會自己編價格。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "同一位客人問兩次，會報兩次價嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不會。同一個需求只估算一次，不會重複報價，客人也就不會先後收到兩個不同的數字。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "驗收確認是怎麼做的？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "完工後老闆在 LINE 打「驗收」，系統發確認訊息給客人，客人回覆「確認」，這筆驗收就留下紀錄。老闆不用自己追客人有沒有確認。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "資料放在哪裡？要另外付伺服器月費嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "資料放在老闆自己的 Google 試算表，不另租伺服器，沒有伺服器月費。LINE 官方帳號的方案費用，由老闆自己付。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "做一套要多少錢？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "價格依串接的難易度而定，不公開固定價。流程是先填 3 分鐘問卷，再用 LINE 聊 15 分鐘免費初診，確認你的估價規則和現有 LINE 帳號後報價。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../../"><img src="../../assets/logo.png" alt="">杰瑞的訂單廚房</a>
+    <a class="btn btn-sm top-cta" href="../../intake/">免費初診</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">選單</button>
+    <nav id="site-nav" class="site-nav" aria-label="主選單">
+      <ul>
+        <li><a href="../../">首頁</a></li>
+        <li><a href="../../services/">服務菜單</a></li>
+        <li><a href="../../diagnosis/">驗食材（診斷服務）</a></li>
+        <li><a href="../../cases/">案例</a></li>
+        <li><a href="../../packages/">工作包</a></li>
+        <li><a href="../" aria-current="page">部落格</a></li>
+        <li><a href="../../about/">關於杰瑞</a></li>
+      </ul>
+      <a class="btn btn-sm" href="../../intake/" rel="noopener">免費初診</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="post">
+<header class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="麵包屑"><a href="../../">首頁</a> ／ <a href="../">部落格</a> ／ LINE 智慧預約估價系統</nav>
+    <h1>客人在 LINE 問價沒人回？讓系統先報價格區間</h1>
+    <p class="post-meta">作者：<a href="../../about/">杰瑞</a>｜<time datetime="2026-12-16">2026 年 12 月 16 日</time>｜對應工作包：<a href="../../packages/#pkg-line-quote">LINE 智慧預約估價系統</a></p>
+  </div>
+</header>
+
+<div class="section">
+  <div class="wrap prose post-body">
+    <aside class="tldr" aria-label="重點摘要">
+      <h2>先講結論</h2>
+      <ul class="bullets">
+        <li>問題：客人在 LINE 問價，老闆在現場沒空回，客人等不到答案就可能去問別家。</li>
+        <li>做法：LINE 智慧預約估價系統讓客人輸入坪數、屋況，系統依老闆給的規則，馬上回一個價格區間，並註明是系統估算。</li>
+        <li>現況：LINE 智慧預約估價系統已在真實營業的 LINE 官方帳號上線。最後價格，還是由老闆確認或場勘後決定。</li>
+      </ul>
+    </aside>
+
+    <div class="post-cta">
+  <a class="btn" href="../../intake/">填 3 分鐘問卷，約免費初診</a>
+  <a class="btn btn-navy" href="https://line.me/R/ti/p/@afr2819p" rel="noopener">不想填問卷？直接加 LINE 問</a>
+  <p class="cta-note">依難易度報價，先免費初診（問卷→LINE 15 分鐘）後報價。直接加 LINE 的人，一樣先做這 15 分鐘初診。</p>
+</div>
+
+    <h2>客人在 LINE 問價，老闆沒空回，會怎樣？</h2>
+    <p>客人傳來問價訊息，老闆在現場沒空回，客人等不到答案就可能去問別家。回得慢的單子，也最容易漏接。</p>
+    <p>以下是常見情境，不是特定客戶的案例：</p>
+    <ul class="bullets">
+      <li>老闆在施工現場，手機一整個下午沒空看。</li>
+      <li>同一位客人隔天又問一次，容易被重複報價。</li>
+      <li>好幾位客人同時傳訊息，其中一位被漏掉。</li>
+    </ul>
+
+    <h2>LINE 智慧預約估價系統是什麼？</h2>
+    <p>LINE 智慧預約估價系統是替到府服務業做的自動回價工具：客人輸入坪數、屋況，系統馬上回價格區間，完工後還能發驗收確認。</p>
+    <p>目前狀態是<strong>已上線</strong>，在真實營業的 LINE 官方帳號運作中。對應工作包在<a href="../../packages/#pkg-line-quote">工作包頁</a>，示範影片和完整介紹在<a href="../../line-quote/">LINE 智慧預約估價系統介紹頁</a>。</p>
+
+    <h2>客人從問價到拿到價格，中間怎麼跑？</h2>
+    <p>整個過程分四步，客人只要在 LINE 打字，老闆不用先回任何一句。</p>
+    <ol class="plain">
+      <li><strong>客人輸入需求。</strong>在 LINE 打坪數、屋況等關鍵字。</li>
+      <li><strong>系統照規則試算。</strong>規則怎麼算，由老闆決定，系統不自己編價格。</li>
+      <li><strong>馬上回價格區間。</strong>訊息裡註明是系統估算，不是真人回覆。</li>
+      <li><strong>老闆定最後價格。</strong>老闆看過需求後確認，或到現場場勘再定。</li>
+    </ol>
+    <figure class="post-fig">
+      <img src="../../assets/blog/line-quote-flow.svg" width="960" height="560" alt="流程圖：客人在 LINE 輸入坪數與屋況，系統依老闆的估價規則試算並回覆價格區間，老闆確認或場勘後定價；完工後老闆打驗收，系統發確認訊息給客人，客人回覆確認，系統留下紀錄。">
+      <figcaption>估價與驗收兩段流程：客人在 LINE 打字，老闆只在定價和完工兩個點出手。</figcaption>
+    </figure>
+
+    <h2>有了系統，老闆少做哪幾件事？</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">狀況</th><th scope="col">原本</th><th scope="col">現在</th></tr></thead>
+        <tbody>
+          <tr><td>客人問價</td><td>老闆有空才回</td><td>客人輸入坪數、屋況，系統馬上回價格區間</td></tr>
+          <tr><td>同一位客人再問</td><td>容易被重複報價</td><td>同一個需求只估算一次</td></tr>
+          <tr><td>多位客人同時傳訊息</td><td>容易有人被漏接</td><td>多人同時留言不會互相卡住（上線後已修正）</td></tr>
+          <tr><td>完工確認</td><td>老闆自己追客人</td><td>系統發確認訊息，客人回覆「確認」就留紀錄</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>手上已經有一套報價算法？<a href="../../intake/">先填問卷</a>，或<a href="https://line.me/R/ti/p/@afr2819p" rel="noopener">直接用 LINE 傳給杰瑞</a>。初診時一起看，它能不能交給系統算。</p>
+
+    <h2>完工後的驗收確認怎麼做？</h2>
+    <p>完工後老闆在 LINE 打「驗收」，系統發確認訊息給客人，客人回覆「確認」，這筆驗收就留下紀錄。</p>
+    <p>老闆不用自己追客人有沒有確認。</p>
+
+    <h2>上線之後修過哪些問題？</h2>
+    <p>LINE 智慧預約估價系統上線後，修過三類實際碰到的問題：</p>
+    <ul class="bullets">
+      <li><strong>重複報價。</strong>現在同一個需求只估算一次。</li>
+      <li><strong>坪數判讀錯誤。</strong>客人輸入的坪數被讀錯過，已修正。</li>
+      <li><strong>多人同時留言卡住。</strong>多位客人同時傳訊息，現在不會互相卡住。</li>
+    </ul>
+
+    <h2>這套系統做不到哪些事？</h2>
+    <p>LINE 智慧預約估價系統不保證成交，也不取代到府場勘。這幾件事不在範圍內：</p>
+    <ul class="bullets">
+      <li>保證成交數。</li>
+      <li>到府場勘與現場議價。</li>
+      <li>與金流、電子發票串接。</li>
+      <li>報價沒有固定規則、全憑現場判斷的生意：系統沒有規則可以算。</li>
+    </ul>
+    <p>另外，LINE 官方帳號的方案費用由老闆自己付。</p>
+
+    <h2>哪種生意適合？</h2>
+    <ul class="bullets">
+      <li>到府服務業，例如清潔、到府維修、到府教學。</li>
+      <li>報價有固定規則，例如依坪數、屋況、服務類型來算。</li>
+      <li>老闆常被「問價」這件事綁住，沒辦法專心做現場。</li>
+    </ul>
+    <p>以下功能<strong>目前規劃中，尚未上線</strong>：Google 日曆串接排到府時間、熟客標記、客戶未到紀錄。</p>
+
+    <h2>初診前要先準備什麼？</h2>
+    <ul class="bullets">
+      <li>你現在怎麼報價：坪數、屋況、服務類型各怎麼算。</li>
+      <li>你現有的 LINE 官方帳號，或打算用哪一個。</li>
+    </ul>
+    <p>依難易度報價，先免費初診（問卷→LINE 15 分鐘）後報價。</p>
+
+    <section class="post-faq" id="faq">
+      <h2>常見問題</h2>
+      <h3>LINE 自動估價適合哪些生意？</h3>
+      <p>適合客人問價、老闆一句一句回的到府服務業，例如清潔、到府維修、到府教學。前提是報價有固定規則，像是依坪數、屋況、服務類型來算。報價全憑現場判斷的生意不適合。</p>
+      <h3>客人在 LINE 輸入什麼，系統才會回價格？</h3>
+      <p>客人輸入坪數、屋況等關鍵字，系統依老闆提供的估價規則試算，馬上回覆價格區間。訊息裡會註明這是系統估算，不是真人回覆。</p>
+      <h3>自動估價會不會報錯價？</h3>
+      <p>系統只回價格區間，最後價格由老闆確認或場勘後決定。估價規則由老闆提供，系統不會自己編價格。</p>
+      <h3>同一位客人問兩次，會報兩次價嗎？</h3>
+      <p>不會。同一個需求只估算一次，不會重複報價，客人也就不會先後收到兩個不同的數字。</p>
+      <h3>驗收確認是怎麼做的？</h3>
+      <p>完工後老闆在 LINE 打「驗收」，系統發確認訊息給客人，客人回覆「確認」，這筆驗收就留下紀錄。老闆不用自己追客人有沒有確認。</p>
+      <h3>資料放在哪裡？要另外付伺服器月費嗎？</h3>
+      <p>資料放在老闆自己的 Google 試算表，不另租伺服器，沒有伺服器月費。LINE 官方帳號的方案費用，由老闆自己付。</p>
+      <h3>做一套要多少錢？</h3>
+      <p>價格依串接的難易度而定，不公開固定價。流程是先填 3 分鐘問卷，再用 LINE 聊 15 分鐘免費初診，確認你的估價規則和現有 LINE 帳號後報價。</p>
+    </section>
+
+    <aside class="post-next">
+      <p>這篇對應的工作包：<a href="../../packages/#pkg-line-quote">LINE 智慧預約估價系統（已上線）</a>。其他工作包在<a href="../../packages/">工作包頁</a>。</p>
+      <div class="post-cta">
+  <a class="btn" href="../../intake/">帶著你的報價算法來初診，看能不能自動回價</a>
+  <a class="btn btn-navy" href="https://line.me/R/ti/p/@afr2819p" rel="noopener">直接 LINE 問：@afr2819p</a>
+  
+</div>
+      <p>LINE ID：<span class="id-copy">@afr2819p</span>（手機長按可複製）</p>
+    </aside>
+  </div>
+</div>
+</article>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>訂單卡在哪？先聊 15 分鐘</h2>
+    <a class="btn" href="../../intake/" rel="noopener">填問卷，預約免費初診</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 杰瑞的訂單廚房. 版權所有.</p>
+    <p class="footer-line"><a href="https://line.me/R/ti/p/@afr2819p" rel="noopener">LINE 官方帳號：@afr2819p</a></p>
+    <p class="footer-line"><a href="https://www.facebook.com/jerryplandesign" rel="noopener">Facebook 粉專</a>｜<a href="https://www.instagram.com/goodusenew/" rel="noopener">Instagram</a>｜<a href="https://www.threads.com/@goodusenew" rel="noopener">Threads</a></p>
+  </div>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

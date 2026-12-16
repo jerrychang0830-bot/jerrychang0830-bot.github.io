@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="t d">
+<title id="t">LINE 智慧預約估價系統流程圖</title>
+<desc id="d">估價流程：客人在 LINE 輸入坪數與屋況，系統依老闆的估價規則試算，回覆價格區間並註明是系統估算，老闆確認或場勘後定最後價格。驗收流程：完工後老闆打驗收，系統發確認訊息給客人，客人回覆確認，系統留下紀錄。</desc>
+<style>
+text{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;fill:#1F3331}
+.h{font-size:20px;font-weight:900;fill:#00594C}
+.s{font-size:15px;fill:#5A6F6C}
+.box{fill:#fff;stroke:#CBE9E2;stroke-width:2}
+.top{fill:#00594C}
+.ar{stroke:#009B85;stroke-width:4;fill:none;marker-end:url(#m)}
+</style>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#009B85"/></marker></defs>
+<rect width="960" height="560" fill="#FFFFFF"/>
+
+<text x="40" y="52" class="h" style="font-size:24px">一、問價：客人打字，系統先回價格區間</text>
+<rect x="40" y="76" width="190" height="130" rx="12" class="box"/><rect x="40" y="76" width="190" height="8" rx="4" class="top"/>
+<text x="58" y="130" class="h">客人輸入</text><text x="58" y="162" class="s">坪數、屋況</text>
+<rect x="270" y="76" width="190" height="130" rx="12" class="box"/><rect x="270" y="76" width="190" height="8" rx="4" class="top"/>
+<text x="288" y="130" class="h">系統試算</text><text x="288" y="162" class="s">依老闆的估價規則</text>
+<rect x="500" y="76" width="190" height="130" rx="12" class="box"/><rect x="500" y="76" width="190" height="8" rx="4" class="top"/>
+<text x="518" y="130" class="h">回覆價格區間</text><text x="518" y="162" class="s">註明是系統估算</text>
+<rect x="730" y="76" width="190" height="130" rx="12" fill="#E3F4F0" stroke="#009B85" stroke-width="3"/>
+<text x="748" y="130" class="h">老闆定價</text><text x="748" y="162" class="s">確認或場勘後決定</text>
+<path d="M232 141 L262 141" class="ar"/><path d="M462 141 L492 141" class="ar"/><path d="M692 141 L722 141" class="ar"/>
+
+<text x="40" y="292" class="h" style="font-size:24px">二、驗收：老闆打一個字，客人回一個字</text>
+<rect x="40" y="316" width="190" height="130" rx="12" class="box"/><rect x="40" y="316" width="190" height="8" rx="4" class="top"/>
+<text x="58" y="370" class="h">老闆打「驗收」</text><text x="58" y="402" class="s">完工後在 LINE 輸入</text>
+<rect x="270" y="316" width="190" height="130" rx="12" class="box"/><rect x="270" y="316" width="190" height="8" rx="4" class="top"/>
+<text x="288" y="370" class="h">系統發確認</text><text x="288" y="402" class="s">訊息給客人</text>
+<rect x="500" y="316" width="190" height="130" rx="12" class="box"/><rect x="500" y="316" width="190" height="8" rx="4" class="top"/>
+<text x="518" y="370" class="h">客人回「確認」</text><text x="518" y="402" class="s">客人回覆即可</text>
+<rect x="730" y="316" width="190" height="130" rx="12" fill="#E3F4F0" stroke="#009B85" stroke-width="3"/>
+<text x="748" y="370" class="h">留下紀錄</text><text x="748" y="402" class="s">這筆驗收記下來</text>
+<path d="M232 381 L262 381" class="ar"/><path d="M462 381 L492 381" class="ar"/><path d="M692 381 L722 381" class="ar"/>
+
+<text x="40" y="500" class="s">同一個需求只估算一次，不重複報價</text>
+<text x="40" y="528" class="s">最後價格由老闆決定，系統不自己編價格</text>
+</svg>
