@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>餐廳進貨單散在各處，月底才知錢花哪？改在網頁登打 | 杰瑞的訂單廚房</title>
+<meta name="description" content="餐飲進貨記帳與成本儀表板是替餐廳老闆做的記帳工具：進貨與營收直接在網頁登打，系統自動彙整進貨、人事、固定支出與利潤。目前規劃中，示範版已完成，尚未在實際店家環境上線。">
+<meta property="og:site_name" content="杰瑞的訂單廚房">
+<meta property="og:type" content="article">
+<meta property="og:title" content="餐廳進貨單散在各處，月底才知錢花哪？改在網頁登打">
+<meta property="og:description" content="餐飲進貨記帳與成本儀表板是替餐廳老闆做的記帳工具：進貨與營收直接在網頁登打，系統自動彙整進貨、人事、固定支出與利潤。目前規劃中，示範版已完成，尚未在實際店家環境上線。">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://jerrychang0830-bot.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="杰瑞的訂單廚房｜行銷 × AI 導入顧問，專治南台灣製造業的接單斷層">
+<meta property="article:published_time" content="2026-12-22">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://jerrychang0830-bot.github.io/assets/og.jpg">
+<link rel="canonical" href="https://jerrychang0830-bot.github.io/blog/restaurant-cost-dashboard/">
+<meta property="og:url" content="https://jerrychang0830-bot.github.io/blog/restaurant-cost-dashboard/">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="stylesheet" href="../../assets/inner.css">
+<style>
+.post-cta{display:flex;flex-direction:column;gap:10px;margin:20px 0;max-width:440px}
+.post-cta .btn{display:block;text-align:center;width:100%}
+.post-cta .cta-note{margin:4px 0 0;font-size:.92rem;color:var(--muted)}
+.id-copy{font-weight:700;letter-spacing:.02em}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "餐廳進貨單散在各處，月底才知錢花哪？改在網頁登打",
+  "description": "餐飲進貨記帳與成本儀表板是替餐廳老闆做的記帳工具：進貨與營收直接在網頁登打，系統自動彙整進貨、人事、固定支出與利潤。目前規劃中，示範版已完成，尚未在實際店家環境上線。",
+  "url": "https://jerrychang0830-bot.github.io/blog/restaurant-cost-dashboard/",
+  "mainEntityOfPage": "https://jerrychang0830-bot.github.io/blog/restaurant-cost-dashboard/",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "inLanguage": "zh-Hant-TW",
+  "image": [
+    "https://jerrychang0830-bot.github.io/assets/blog/restaurant-cost-flow.svg",
+    "https://jerrychang0830-bot.github.io/assets/og.jpg"
+  ],
+  "keywords": "餐飲進貨記帳, 餐廳成本儀表板, 餐廳進貨管理, 多分店成本比較, Google 試算表記帳",
+  "author": {
+    "@type": "Person",
+    "name": "杰瑞",
+    "url": "https://jerrychang0830-bot.github.io/about/"
+  },
+  "publisher": {
+    "@type": "ProfessionalService",
+    "name": "杰瑞的訂單廚房",
+    "url": "https://jerrychang0830-bot.github.io/"
+  },
+  "about": {
+    "@type": "Service",
+    "name": "餐飲進貨記帳與成本儀表板",
+    "url": "https://jerrychang0830-bot.github.io/packages/#pkg-restaurant",
+    "provider": {
+      "@type": "ProfessionalService",
+      "name": "杰瑞的訂單廚房",
+      "url": "https://jerrychang0830-bot.github.io/"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://jerrychang0830-bot.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "部落格",
+      "item": "https://jerrychang0830-bot.github.io/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "餐飲進貨記帳與成本儀表板",
+      "item": "https://jerrychang0830-bot.github.io/blog/restaurant-cost-dashboard/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://jerrychang0830-bot.github.io/blog/restaurant-cost-dashboard/",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "餐廳進貨和成本，怎麼不用等月底才知道？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "餐飲進貨記帳與成本儀表板讓店家在網頁登打進貨與營收。系統自動彙整進貨、人事、固定支出與利潤。目前規劃中，示範版已完成。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "登打進貨和營收，還要先填 Excel 嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不用。餐飲進貨記帳與成本儀表板讓店家在網頁直接登打進貨與營收，不需要先填 Excel。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "餐飲成本儀表板，員工會看到利潤嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不會。權限分老闆、店長、員工三級，員工看不到人事與利潤。系統支援多分店與多帳號。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "登錯或刪錯資料，救得回來嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "系統內建操作紀錄、資料匯出匯入、回收桶與快照還原。這些功能在示範版裡已完成，還沒有在實際店家環境使用過。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "現在已經有餐廳在用了嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "還沒有。餐飲進貨記帳與成本儀表板目前規劃中，示範版已完成，尚未在實際店家環境上線。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "餐飲進貨記帳與成本儀表板會幫我報稅或開發票嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不會。報稅、會計師簽證與統一發票開立都不在範圍內。LINE 叫貨與 AI 貨單辨識，也不在這個工作包。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "做一套要多少錢？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "價格依需求與串接難易度而定，不公開固定價。流程是先填 3 分鐘問卷，再用 LINE 聊 15 分鐘免費初診，確認問題後報價。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../../"><img src="../../assets/logo.png" alt="">杰瑞的訂單廚房</a>
+    <a class="btn btn-sm top-cta" href="../../intake/">免費初診</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">選單</button>
+    <nav id="site-nav" class="site-nav" aria-label="主選單">
+      <ul>
+        <li><a href="../../">首頁</a></li>
+        <li><a href="../../services/">服務菜單</a></li>
+        <li><a href="../../diagnosis/">驗食材（診斷服務）</a></li>
+        <li><a href="../../cases/">案例</a></li>
+        <li><a href="../../packages/">工作包</a></li>
+        <li><a href="../" aria-current="page">部落格</a></li>
+        <li><a href="../../about/">關於杰瑞</a></li>
+      </ul>
+      <a class="btn btn-sm" href="../../intake/" rel="noopener">免費初診</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<article class="post">
+<header class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="麵包屑"><a href="../../">首頁</a> ／ <a href="../">部落格</a> ／ 餐飲進貨記帳與成本儀表板</nav>
+    <h1>餐廳進貨單散在各處，月底才知錢花哪？改在網頁登打</h1>
+    <p class="post-meta">作者：<a href="../../about/">杰瑞</a>｜發布與更新：<time datetime="2026-12-22">2026 年 12 月 22 日</time>｜對應工作包：<a href="../../packages/#pkg-restaurant">餐飲進貨記帳與成本儀表板</a></p>
+  </div>
+</header>
+
+<div class="section">
+  <div class="wrap prose post-body">
+    <aside class="tldr" aria-label="重點摘要">
+      <h2>先講結論</h2>
+      <ul class="bullets">
+        <li>餐廳的進貨單、營收和人事支出散在各處，月底才知道錢花哪。</li>
+        <li>餐飲進貨記帳與成本儀表板讓店家在網頁直接登打，系統自動彙整出利潤。</li>
+        <li>餐飲進貨記帳與成本儀表板目前規劃中，示範版已完成，尚未在實際店家上線。</li>
+      </ul>
+    </aside>
+
+    <div class="post-cta">
+      <a class="btn" href="../../intake/">填 3 分鐘問卷，免費初診看你的店適不適合</a>
+      <a class="btn btn-navy" href="https://line.me/R/ti/p/@afr2819p" rel="noopener">不想填問卷？直接加 LINE 問</a>
+      <p class="cta-note">直接加 LINE 傳訊息，一樣先做 15 分鐘免費初診，再依難易度報價。</p>
+    </div>
+
+    <h2>餐廳的錢，為什麼月底才看得清楚？</h2>
+    <p>進貨單、營收、人事與固定支出散在紙本、LINE 和 Excel 裡，要等月底整理，才看得出錢花去哪。</p>
+    <p>以下是常見情境，不是特定客戶的案例：</p>
+    <ul class="bullets">
+      <li>進貨單塞在抽屜，叫貨紀錄留在 LINE 對話裡。</li>
+      <li>營收記在 Excel，人事和固定支出又是另一份。</li>
+      <li>開了分店，每家店的帳都要對一次。</li>
+    </ul>
+
+    <h2>餐飲進貨記帳與成本儀表板是什麼？</h2>
+    <p>餐飲進貨記帳與成本儀表板是替餐廳老闆做的記帳工具，在網頁登打進貨與營收，系統自動彙整成本。</p>
+    <p>不用先填 Excel，資料放在老闆自己的 Google 試算表。</p>
+    <p>目前狀態是<strong>規劃中</strong>。對應工作包看<a href="../../packages/#pkg-restaurant">工作包頁的餐飲進貨記帳與成本儀表板</a>，示範影片在<a href="../../cases/#case-restaurant">案例頁的餐飲示範專案</a>。</p>
+
+    <h2>登打之後，數字怎麼變成儀表板？</h2>
+    <p>店裡的人在網頁登打進貨與營收，系統自動彙整，儀表板上就看得到進貨、人事、固定支出與利潤。</p>
+    <ol class="plain">
+      <li><strong>店裡登打。</strong>在網頁直接輸入進貨與營收。</li>
+      <li><strong>系統彙整。</strong>自動整理成本結構。</li>
+      <li><strong>老闆查看。</strong>看進貨、人事、固定支出與利潤。</li>
+      <li><strong>資料存放。</strong>存在老闆自己的 Google 試算表。</li>
+    </ol>
+    <figure class="post-fig narrow">
+      <img src="../../assets/blog/restaurant-cost-flow.svg" width="420" height="640" alt="流程圖：店裡的人在網頁登打進貨與營收，系統自動彙整成本結構，老闆在儀表板看進貨、人事、固定支出與利潤，資料存在老闆自己的 Google 試算表。系統另有操作紀錄、資料匯出匯入、回收桶與快照還原，目前規劃中，示範版已完成。">
+      <figcaption>流程文字版：網頁登打、系統彙整、儀表板查看、存進試算表。登錯時有操作紀錄等四項退路，示範版已有。</figcaption>
+    </figure>
+
+    <h2>有了這套，店裡少做哪幾件事？</h2>
+    <p>少掉的是月底翻單據、重新整理成本這一步，改成平常在網頁登打，由儀表板自動彙整數字。</p>
+    <p>下表是規劃中的做法，還沒在實際店家用過。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">要做的事</th><th scope="col">原本</th><th scope="col">規劃中的做法</th></tr></thead>
+        <tbody>
+          <tr><td>記進貨與營收</td><td>散在紙本、LINE 和 Excel</td><td>在網頁直接登打</td></tr>
+          <tr><td>看成本</td><td>等月底自己整理</td><td>儀表板自動彙整進貨、人事、固定支出與利潤</td></tr>
+          <tr><td>多分店對帳</td><td>每家店分開對</td><td>支援多分店，可切換，也能比較分店</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="post-cta">
+      <a class="btn" href="../../intake/">填問卷，帶著現在的進貨與帳目來初診</a>
+      <p class="cta-note">或<a href="https://line.me/R/ti/p/@afr2819p" rel="noopener">加 LINE 說說你的店現在怎麼記帳</a>。傳訊息後同樣先做免費初診（15 分鐘），再依難易度報價。</p>
+    </div>
+
+    <h2>多分店、多個人用，誰看得到什麼？</h2>
+    <p>系統支援多分店與多帳號，權限分老闆、店長、員工三級，其中員工看不到人事與利潤這兩類數字。</p>
+
+    <h2>登錯或刪錯資料，救得回來嗎？</h2>
+    <p>系統內建操作紀錄、資料匯出匯入、回收桶與快照還原，登錯或刪錯資料時，有路可以救回來。</p>
+    <p>示範版已包含登入與權限、帳號管理、操作紀錄、備份與救援。這些功能還沒在實際店家用過。</p>
+
+    <h2>現在做到哪？還有什麼沒做？</h2>
+    <p>餐飲進貨記帳與成本儀表板目前是規劃中，示範版已經完成，但還沒有在實際店家環境上線。</p>
+    <p>所以現在沒有店家實績可以給你看。案例頁的示範影片，畫面是示範資料。</p>
+
+    <h2>這套做不到哪些事？</h2>
+    <p>餐飲進貨記帳與成本儀表板不保證降低成本，也不保證提高利潤，只負責把數字整理清楚。這幾件事不在範圍內：</p>
+    <ul class="bullets">
+      <li>報稅、會計師簽證與統一發票開立。</li>
+      <li>LINE 叫貨與 AI 貨單辨識。</li>
+    </ul>
+
+    <h2>哪種店適合？</h2>
+    <p>進貨單與營收散在紙本、LINE、Excel，月底才算帳的餐廳，最用得上餐飲進貨記帳與成本儀表板。</p>
+    <p><strong>不適合</strong>：只想要報稅或開發票的工具，或想先看到店家實績才決定的人。</p>
+
+    <h2>初診前要先準備什麼？</h2>
+    <p>初診前準備兩件事：進貨單與營收現在記在紙本、LINE 還是 Excel，以及有幾家分店、誰要登打、誰只能看。</p>
+    <p>依難易度報價，先免費初診（問卷→LINE 15 分鐘）後報價。</p>
+
+    <section class="post-faq" id="faq">
+      <h2>常見問題</h2>
+      <h3>餐廳進貨和成本，怎麼不用等月底才知道？</h3>
+      <p>餐飲進貨記帳與成本儀表板讓店家在網頁登打進貨與營收。系統自動彙整進貨、人事、固定支出與利潤。目前規劃中，示範版已完成。</p>
+      <h3>登打進貨和營收，還要先填 Excel 嗎？</h3>
+      <p>不用。餐飲進貨記帳與成本儀表板讓店家在網頁直接登打進貨與營收，不需要先填 Excel。</p>
+      <h3>餐飲成本儀表板，員工會看到利潤嗎？</h3>
+      <p>不會。權限分老闆、店長、員工三級，員工看不到人事與利潤。系統支援多分店與多帳號。</p>
+      <h3>登錯或刪錯資料，救得回來嗎？</h3>
+      <p>系統內建操作紀錄、資料匯出匯入、回收桶與快照還原。這些功能在示範版裡已完成，還沒有在實際店家環境使用過。</p>
+      <h3>現在已經有餐廳在用了嗎？</h3>
+      <p>還沒有。餐飲進貨記帳與成本儀表板目前規劃中，示範版已完成，尚未在實際店家環境上線。</p>
+      <h3>餐飲進貨記帳與成本儀表板會幫我報稅或開發票嗎？</h3>
+      <p>不會。報稅、會計師簽證與統一發票開立都不在範圍內。LINE 叫貨與 AI 貨單辨識，也不在這個工作包。</p>
+      <h3>做一套要多少錢？</h3>
+      <p>價格依需求與串接難易度而定，不公開固定價。流程是先填 3 分鐘問卷，再用 LINE 聊 15 分鐘免費初診，確認問題後報價。</p>
+    </section>
+
+    <aside class="post-next">
+      <p>這篇對應的工作包：<a href="../../packages/#pkg-restaurant">餐飲進貨記帳與成本儀表板（規劃中）</a>。其他工作包在<a href="../../packages/">工作包頁</a>。</p>
+      <div class="post-cta">
+      <a class="btn" href="../../intake/">把進貨單與帳目現況帶來，初診看能不能整理成一張儀表板</a>
+      <a class="btn btn-navy" href="https://line.me/R/ti/p/@afr2819p" rel="noopener">直接 LINE 問：@afr2819p</a>
+      <p class="cta-note">直接加 LINE 的人，傳訊息後一樣先做 15 分鐘免費初診，再依難易度報價。</p>
+    </div>
+      <p>LINE ID：<span class="id-copy">@afr2819p</span>（手機長按可複製）</p>
+    </aside>
+  </div>
+</div>
+</article>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>訂單卡在哪？先聊 15 分鐘</h2>
+    <a class="btn" href="../../intake/" rel="noopener">填問卷，預約免費初診</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© 2026 杰瑞的訂單廚房. 版權所有.</p>
+    <p class="footer-line"><a href="https://line.me/R/ti/p/@afr2819p" rel="noopener">LINE 官方帳號：@afr2819p</a></p>
+    <p class="footer-line"><a href="https://www.facebook.com/jerryplandesign" rel="noopener">Facebook 粉專</a>｜<a href="https://www.instagram.com/goodusenew/" rel="noopener">Instagram</a>｜<a href="https://www.threads.com/@goodusenew" rel="noopener">Threads</a></p>
+  </div>
+</footer>
+<script src="../../assets/site.js" defer></script>
+</body>
+</html>

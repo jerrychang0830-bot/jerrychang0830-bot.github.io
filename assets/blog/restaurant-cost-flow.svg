@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 640" role="img" aria-labelledby="t d">
+<title id="t">餐飲進貨記帳與成本儀表板流程圖</title>
+<desc id="d">店裡的人在網頁登打進貨與營收，系統自動彙整成本結構，老闆在儀表板看進貨、人事、固定支出與利潤，資料存在老闆自己的 Google 試算表。系統另有操作紀錄、資料匯出匯入、回收桶與快照還原，目前規劃中，示範版已完成，尚未在實際店家環境上線。</desc>
+<style>
+text{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;fill:#1F3331}
+.h{font-size:21px;font-weight:900;fill:#00594C}
+.s{font-size:17px;fill:#5A6F6C}
+.box{fill:#fff;stroke:#CBE9E2;stroke-width:2}
+.top{fill:#00594C}
+.ar{stroke:#009B85;stroke-width:4;fill:none;marker-end:url(#m)}
+</style>
+<defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#009B85"/></marker></defs>
+<rect width="420" height="640" fill="#FFFFFF"/>
+<text x="20" y="36" class="h">記帳流程</text>
+<rect x="20" y="60" width="380" height="74" rx="12" class="box"/><rect x="20" y="60" width="8" height="74" rx="4" class="top"/>
+<text x="44" y="91" class="h">店裡在網頁登打</text><text x="44" y="118" class="s">進貨與營收，不用先填 Excel</text>
+<path d="M210 136 L210 156" class="ar"/>
+<rect x="20" y="162" width="380" height="74" rx="12" class="box"/><rect x="20" y="162" width="8" height="74" rx="4" class="top"/>
+<text x="44" y="193" class="h">系統自動彙整</text><text x="44" y="220" class="s">整理成本結構</text>
+<path d="M210 238 L210 258" class="ar"/>
+<rect x="20" y="264" width="380" height="74" rx="12" class="box"/><rect x="20" y="264" width="8" height="74" rx="4" class="top"/>
+<text x="44" y="295" class="h">老闆看儀表板</text><text x="44" y="322" class="s">進貨、人事、固定支出、利潤</text>
+<path d="M210 340 L210 360" class="ar"/>
+<rect x="20" y="366" width="380" height="74" rx="12" fill="#E3F4F0" stroke="#009B85" stroke-width="3"/>
+<text x="44" y="397" class="h">資料存進試算表</text><text x="44" y="424" class="s">老闆自己的 Google 試算表</text>
+<text x="20" y="480" class="h">登錯、刪錯時的退路（示範版已有）</text>
+<rect x="20" y="498" width="380" height="80" rx="12" fill="#F7FAF9" stroke="#5A6F6C" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="44" y="532" class="s">操作紀錄、資料匯出匯入、</text><text x="44" y="558" class="s">回收桶、快照還原</text>
+<text x="20" y="614" class="s">目前規劃中，尚未在實際店家環境上線</text>
+</svg>
